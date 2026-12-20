@@ -1,0 +1,18 @@
+Éisc|Áiteanna|An fharraige|Tuilleadh
+Iasc an lae|Is mó a fheictear an mhí seo|Treoracha agus comhairle|Gnáthdhromchla na farraige|Éirí na gréine|Luí na gréine|Taoidí níos mó|Taoidí níos lú|Ríofa ar an ngléas seo. Ní tomhas beo ná réamhaisnéis é.
+Gach iasc|Grúpa|Réigiún|Gnáthóg|Éisc a bhfuil scéal acu: %lld|Níl aon rud anseo fós|Gach iasc taifeadta|Ainm agus stádas iasc eile: %lld|Ainm i dteanga ar bith
+Deargáin|Doingeanna agus garúpaigh|Sealgairí an aigéin|Éisc bheaga airgid|Ballaigh agus éisc phearóide|Leathóga|Muintir an troisc|Eascanna agus múraenaí|Deilgneach agus nimhiúil|Cruthanna aisteacha|Roic|Siorcanna|Bradáin agus bric|Aibhneacha agus lochanna
+Sceir charraigeach|Gaineamh|Féar mara|Farraige oscailte|Uisce domhain|Béal abhann|Foraois cheilpe|Abhainn|Loch
+An Mhuir Aeigéach agus an Chipir|An Mheánmhuir láir|An Mhuir Dhubh|An tAtlantach Ibéarach|An tAtlantach Thoir Thuaidh|Farraigí Nordacha agus fiordanna|Muir Bhailt
+Dealga nimhiúla|D’fhéadfadh sé greim a bhaint|Turraing leictreach|D’fhéadfadh sé tú a bhreoiteacht má itear é|Marfach má itear é|Nuatheacht sa mhuir seo
+Is lú imní|Beagnach faoi bhagairt|Leochaileach|I mbaol|I mbaol criticiúil|Imithe san fhiántas|Imithe in éag|Róbheagán sonraí
+Seilgeann sé|Seilgthe ag|Cosúil nó gaolmhar|Cá háit le cuardach
+Sábháilte|Chonaic mé é|Garchabhair do ghathanna agus nimhiú|Conas é a aithint|Scéal agus stair|Comhairle|Tá na scéalta scríofa i nGréigis agus i mBéarla.|Fine|Gnáthdhoimhneacht|Fad suas le timpeall|Stádas ar an Liosta Dearg|Na míonna is fearr|Cé chomh minic a thaifeadtar é, ó shonraí oscailte GBIF.|Grianghraf de %@
+Físeáin|Níl aon fhíseán den iasc seo fós. Is féidir leat do cheann féin a chur leis.|Cuir d’fhíseán féin leis|Níorbh fhéidir an físeán seo a chur leis.|Scrios|Fanann sé seo ar do ghléas.
+Cad a fheiceann tú anois?|Plean|Ar an gcladach|Snámh nó snorcláil|Bád beag|Gaoth: %lld Beaufort|Ciúin|Beag|Measartha|Ard|Uisce glan|Toirneach nó scamaill dhorcha stoirme
+Breathnaíonn sé go maith|Bí cúramach|Fan ar tír|Toirneach in aice láimhe: fág an t-uisce agus an cladach oscailte.|Tá an ghaoth láidir don phlean seo.|Tá na tonnta ard don phlean seo.|In uisce modartha ní fheiceann daoine eile thú.|Bíonn an t-uisce fuar de ghnáth an mhí seo. Caith culaith agus ná fan i bhfad.|Tá sé dorcha nó ag éirí dorcha.|Níl aon rud a chuir tú isteach ina choinne. Féach ar an réamhaisnéis oifigiúil freisin.|Comhairle ghinearálta í seo. Ní ghlacann sí áit réamhaisnéis oifigiúil, brat na trá ná garda tarrthála.
+Gealach nua|Corrán ag líonadh|An chéad cheathrú|Gealach ag líonadh|Gealach lán|Gealach ag dul ar gcúl|An cheathrú dheireanach|Corrán ag dul ar gcúl
+Oscail in Apple Maps|Tá tú ag fágáil Pelagos. Úsáideann Apple Maps an t-idirlíon.|Glaoigh ar 112
+Éisc a chonaic mé|Éisc éagsúla: %lld|Éisc shábháilte|Oscail iasc agus tapáil “Chonaic mé é”.|Lá|Gan lua|Nóta
+Gan chuntais, gan fhógraí, gan anailísíocht agus gan rianú. Fanann do nótaí, éisc shábháilte agus físeáin ar do ghléasanna.|Ní cheanglaíonn an aip leis an idirlíon riamh. Tá gach a bhfeiceann tú istigh inti. Ní osclaíonn ach naisc a thapálann tú an brabhsálaí, Maps nó an fón.|Ní iarrann sí do shuíomh. Roghnaíonn tú féin an réigiún.|Grianghraif, físeáin agus sonraí|Is ó Wikimedia Commons na grianghraif agus na físeáin, faoin gceadúnas atá luaite in aice le gach ceann. Athraíodh a méid don aip seo.
+Iasc nua agus a scéal gach lá.|Farraige agus séasúr|Gnáth-theocht an uisce, an ghrian, an Ghealach agus éisc na míosa.|Roghnaíonn sé réigiún mara na giuirléide seo.|Insíonn sé iasc an lae inniu do do réigiún.

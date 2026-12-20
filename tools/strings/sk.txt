@@ -1,0 +1,18 @@
+Ryby|Miesta|Stav mora|Viac
+Ryba dňa|Tento mesiac najčastejšie videné|Príručky a rady|Zvyčajná hladina mora|Východ slnka|Západ slnka|Väčší príliv a odliv|Menší príliv a odliv|Vypočítané v tomto zariadení. Nie je to živé meranie ani predpoveď.
+Všetko|Skupina|Oblasť|Prostredie|Ryby s príbehmi: %lld|Zatiaľ tu nič nie je|Všetky zaznamenané ryby|Názvy a stav ďalších rýb: %lld|Názov v ľubovoľnom jazyku
+Pražmovité|Ostriežovce a kanice|Lovci oceánu|Malé strieborné ryby|Pyskáče a papagájovité ryby|Platesy|Čeľaď treskovitých|Úhory a murény|Ostnaté a jedovaté|Zvláštne tvary|Raje|Žraloky|Lososy a pstruhy|Rieky a jazerá
+Skalný útes|Piesok|Morská tráva|Otvorené more|Hlboká voda|Ústie rieky|Les z chalúh|Rieka|Jazero
+Egejské more a Cyprus|Stredné Stredomorie|Čierne more|Iberský Atlantik|Severovýchodný Atlantik|Severské moria a fjordy|Baltské more
+Jedovaté ostne|Môže uhryznúť|Elektrický výboj|Po zjedení môže spôsobiť chorobu|Po zjedení smrteľná|Nový prišelec v tomto mori
+Najmenej ohrozený|Takmer ohrozený|Zraniteľný|Ohrozený|Kriticky ohrozený|Vyhynutý vo voľnej prírode|Vyhynutý|Príliš málo údajov
+Loví|Lovia ju|Podobné alebo príbuzné|Kde hľadať
+Uložené|Videl(a) som ju|Prvá pomoc pri bodnutí a otrave|Ako ju spoznať|Príbeh a história|Rada|Príbehy sú napísané po grécky a anglicky.|Čeľaď|Zvyčajná hĺbka|Dĺžka až asi|Stav na Červenom zozname|Najlepšie mesiace|Ako často ju ľudia zaznamenávajú, podľa otvorených dát GBIF.|Fotografia: %@
+Videá|K tejto rybe zatiaľ nie je video. Môžete pridať vlastné.|Pridať vlastné video|Toto video sa nepodarilo pridať.|Vymazať|Toto zostáva vo vašom zariadení.
+Čo teraz vidíte?|Plán|Na brehu|Plávanie alebo šnorchlovanie|Malý čln|Vietor: %lld Beaufortovej stupnice|Pokoj|Malé|Mierne|Vysoké|Čistá voda|Hromy alebo tmavé búrkové mraky
+Vyzerá to dobre|Pozor|Zostaňte na brehu|Búrka nablízku: opustite vodu aj otvorené pobrežie.|Vietor je na tento plán silný.|Vlny sú na tento plán vysoké.|V kalnej vode vás ostatní nevidia.|Voda býva tento mesiac studená. Vezmite si oblek a zostaňte krátko.|Je tma alebo sa stmieva.|Nič z toho, čo ste zadali, tomu nebráni. Pozrite si aj oficiálnu predpoveď.|Toto sú všeobecné rady. Nenahrádzajú oficiálnu predpoveď, vlajku na pláži ani plavčíka.
+Nov|Dorastajúci kosáčik|Prvá štvrť|Dorastajúci mesiac|Spln|Cúvajúci mesiac|Posledná štvrť|Cúvajúci kosáčik
+Otvoriť v Mapách Apple|Opúšťate Pelagos. Mapy Apple používajú internet.|Zavolať 112
+Ryby, ktoré som videl(a)|Rôzne ryby: %lld|Uložené ryby|Otvorte rybu a klepnite na „Videl(a) som ju“.|Deň|Neuvedené|Poznámka
+Žiadne účty, reklamy, analytika ani sledovanie. Vaše poznámky, uložené ryby a videá zostávajú vo vašich zariadeniach.|Aplikácia sa nikdy nepripája na internet. Všetko, čo vidíte, je v nej. Len odkazy, na ktoré klepnete, otvoria prehliadač, Mapy alebo telefón.|Nepýta sa na vašu polohu. Oblasť si vyberáte sami.|Fotografie, videá a dáta|Fotografie a videá pochádzajú z Wikimedia Commons pod licenciou uvedenou pri každom z nich. Pre túto aplikáciu bola zmenená ich veľkosť.
+Každý deň nová ryba a jej príbeh.|More a ročné obdobie|Zvyčajná teplota vody, slnko, Mesiac a ryby mesiaca.|Vyberá morskú oblasť tohto widgetu.|Povie vám dnešnú rybu pre vašu oblasť.

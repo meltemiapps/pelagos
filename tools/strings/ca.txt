@@ -1,0 +1,18 @@
+Peixos|Llocs|Estat del mar|Més
+Peix del dia|Els més vistos aquest mes|Guies i consells|Superfície habitual del mar|Sortida del sol|Posta de sol|Marees més grans|Marees més petites|Calculat en aquest dispositiu. No és una mesura en directe ni una previsió.
+Tots|Grup|Zona|Hàbitat|Peixos amb històries: %lld|Encara no hi ha res|Tots els peixos registrats|Noms i estat d’altres peixos: %lld|Nom en qualsevol llengua
+Espàrids|Llobarros i neros|Caçadors de l’oceà|Peixets platejats|Tords i peixos lloro|Peixos plans|Família del bacallà|Anguiles i morenes|Espinosos i verinosos|Formes curioses|Rajades|Taurons|Salmons i truites|Rius i llacs
+Escull rocós|Sorra|Praderia marina|Mar obert|Aigua profunda|Desembocadura|Bosc de quelp|Riu|Llac
+Egeu i Xipre|Mediterrània central|Mar Negre|Atlàntic ibèric|Atlàntic nord-est|Mars nòrdics i fiords|Mar Bàltic
+Espines verinoses|Pot mossegar|Descàrrega elèctrica|Pot fer emmalaltir si es menja|Mortal si es menja|Nouvingut en aquest mar
+Risc mínim|Gairebé amenaçat|Vulnerable|En perill|En perill crític|Extint en estat salvatge|Extint|Massa poques dades
+Caça|El cacen|Semblants o parents|On buscar-lo
+Desat|L’he vist|Primers auxilis per a picades i intoxicació|Com reconèixer-lo|Relat i història|Consell|Les històries estan escrites en grec i anglès.|Família|Fondària habitual|Llargada fins a uns|Estat a la Llista Vermella|Millors mesos|Amb quina freqüència es registra, segons dades obertes de GBIF.|Foto de %@
+Vídeos|Encara no hi ha cap vídeo d’aquest peix. Podeu afegir-hi el vostre.|Afegeix un vídeo propi|No s’ha pogut afegir aquest vídeo.|Suprimeix|Això es queda al vostre dispositiu.
+Què veieu ara?|Pla|A la riba|Nedar o fer snorkel|Barca petita|Vent: %lld Beaufort|Calma|Petites|Moderades|Altes|Aigua clara|Trons o núvols foscos de tempesta
+Fa bona pinta|Aneu amb compte|Quedeu-vos a terra|Trons a prop: sortiu de l’aigua i de la costa oberta.|El vent és fort per a aquest pla.|Les onades són altes per a aquest pla.|En aigua tèrbola els altres no us veuen.|L’aigua sol ser freda aquest mes. Poseu-vos un vestit i estigueu-hi poca estona.|És fosc o es fa fosc.|Res del que heu introduït hi va en contra. Consulteu també la previsió oficial.|Són consells generals. No substitueixen la previsió oficial, la bandera de la platja ni un socorrista.
+Lluna nova|Lluna creixent|Quart creixent|Gibosa creixent|Lluna plena|Gibosa minvant|Quart minvant|Lluna minvant
+Obre a Mapes d’Apple|Sortiu de Pelagos. Mapes d’Apple fa servir internet.|Truca al 112
+Peixos que he vist|Peixos diferents: %lld|Peixos desats|Obriu un peix i toqueu «L’he vist».|Dia|No indicat|Nota
+Sense comptes, anuncis, anàlisi ni seguiment. Les notes, els peixos desats i els vídeos es queden als vostres dispositius.|L’app no es connecta mai a internet. Tot el que veieu és a dins. Només els enllaços que toqueu obren el navegador, Mapes o el telèfon.|No demana la vostra ubicació. La zona la trieu vosaltres.|Fotos, vídeos i dades|Les fotos i els vídeos són de Wikimedia Commons, amb la llicència indicada al costat de cadascun. S’han redimensionat per a aquesta app.
+Cada dia un peix nou i la seva història.|Mar i estació|Temperatura habitual de l’aigua, sol, Lluna i els peixos del mes.|Tria la zona marina d’aquest widget.|Us diu el peix d’avui per a la vostra zona.

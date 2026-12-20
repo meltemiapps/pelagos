@@ -1,0 +1,18 @@
+Kalad|Paigad|Mere olek|Veel
+Päeva kala|Sel kuul enim nähtud|Juhendid ja nõuanded|Tavaline merepind|Päikesetõus|Päikeseloojang|Suuremad looded|Väiksemad looded|Arvutatud selles seadmes. See ei ole reaalajas mõõtmine ega prognoos.
+Kõik|Rühm|Piirkond|Elupaik|Lugudega kalu: %lld|Siin pole veel midagi|Kõik kirja pandud kalad|Teiste kalade nimed ja seisund: %lld|Nimi mis tahes keeles
+Merikogerlased|Meriahvenad ja kiviahvenad|Ookeani kütid|Väikesed hõbedased kalad|Huulkalad ja papagoikalad|Lestalised|Tursklased|Angerjad ja mureenid|Ogalised ja mürgised|Kummalised kujud|Raid|Haid|Lõhed ja forellid|Jõed ja järved
+Kaljurahu|Liiv|Mererohi|Avameri|Sügav vesi|Jõesuue|Pruunvetikamets|Jõgi|Järv
+Egeuse meri ja Küpros|Vahemere keskosa|Must meri|Ibeeria Atlant|Kirde-Atlant|Põhjamered ja fjordid|Läänemeri
+Mürgised ogad|Võib hammustada|Elektrilöök|Söömine võib haigeks teha|Söömine on surmav|Uustulnuk selles meres
+Ohuväline|Ohulähedane|Ohualdis|Eriti ohustatud|Äärmiselt ohustatud|Looduses välja surnud|Välja surnud|Liiga vähe andmeid
+Ta püüab|Teda püüavad|Sarnased või suguluses|Kust otsida
+Salvestatud|Nägin seda|Esmaabi torgete ja mürgituse korral|Kuidas ära tunda|Lugu ja ajalugu|Nõuanne|Lood on kirjutatud kreeka ja inglise keeles.|Sugukond|Tavaline sügavus|Pikkus kuni umbes|Seisund punases nimestikus|Parimad kuud|Kui sageli seda kirja pannakse, GBIF-i avaandmete põhjal.|Foto: %@
+Videod|Sellest kalast pole veel videot. Võite lisada enda oma.|Lisa oma video|Seda videot ei saanud lisada.|Kustuta|See jääb teie seadmesse.
+Mida te praegu näete?|Plaan|Kaldal|Ujumine või snorgeldamine|Väike paat|Tuul: %lld Beaufort’i|Vaikne|Väikesed|Mõõdukad|Kõrged|Selge vesi|Äike või tumedad tormipilved
+Paistab hea|Olge ettevaatlik|Jääge kaldale|Äike lähedal: tulge veest välja ja lahkuge lagedalt kaldalt.|Tuul on selle plaani jaoks tugev.|Lained on selle plaani jaoks kõrged.|Sogases vees teised teid ei näe.|Vesi on sel kuul tavaliselt külm. Kandke ülikonda ja olge vees lühikest aega.|On pime või läheb pimedaks.|Miski sisestatust ei räägi selle vastu. Vaadake ka ametlikku prognoosi.|Need on üldised nõuanded. Need ei asenda ametlikku prognoosi, ranna lippu ega vetelpäästjat.
+Noorkuu|Kasvav sirp|Esimene veerand|Kasvav kuu|Täiskuu|Kahanev kuu|Viimane veerand|Kahanev sirp
+Ava Apple’i Kaartides|Lahkute Pelagosest. Apple’i Kaardid kasutab internetti.|Helista 112
+Kalad, mida olen näinud|Erinevaid kalu: %lld|Salvestatud kalad|Avage kala ja puudutage „Nägin seda“.|Päev|Märkimata|Märkus
+Ei kontosid, reklaami, analüütikat ega jälgimist. Teie märkmed, salvestatud kalad ja videod jäävad teie seadmetesse.|Rakendus ei loo kunagi internetiühendust. Kõik, mida näete, on selle sees. Ainult puudutatud lingid avavad brauseri, Kaardid või telefoni.|See ei küsi teie asukohta. Piirkonna valite ise.|Fotod, videod ja andmed|Fotod ja videod on pärit Wikimedia Commonsist igaühe juures märgitud litsentsi alusel. Nende suurust on selle rakenduse jaoks muudetud.
+Iga päev uus kala ja selle lugu.|Meri ja aastaaeg|Tavaline veetemperatuur, päike, Kuu ja kuu kalad.|Valib selle vidina merepiirkonna.|Ütleb teie piirkonna tänase kala.

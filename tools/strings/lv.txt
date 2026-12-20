@@ -1,0 +1,18 @@
+Zivis|Vietas|Jūra|Vairāk
+Dienas zivs|Šomēnes visbiežāk redzētās|Ceļveži un padomi|Parastā jūras virsma|Saullēkts|Saulriets|Lielāki paisumi un bēgumi|Mazāki paisumi un bēgumi|Aprēķināts šajā ierīcē. Tas nav tiešs mērījums vai prognoze.
+Visas|Grupa|Reģions|Dzīvotne|Zivis ar stāstiem: %lld|Šeit vēl nekā nav|Visas reģistrētās zivis|Citu zivju nosaukumi un statuss: %lld|Nosaukums jebkurā valodā
+Jūras karūsas|Jūras asari un grupēri|Okeāna mednieki|Mazas sudrabainas zivis|Lūpzivis un papagaiļzivis|Plekstveidīgās|Mencu dzimta|Zuši un murēnas|Dzeloņainas un indīgas|Dīvainas formas|Rajas|Haizivis|Laši un foreles|Upes un ezeri
+Klinšains rifs|Smiltis|Jūras zāle|Atklāta jūra|Dziļūdens|Upes grīva|Brūnaļģu mežs|Upe|Ezers
+Egejas jūra un Kipra|Vidusjūras centrālā daļa|Melnā jūra|Ibērijas Atlantija|Ziemeļaustrumu Atlantija|Ziemeļu jūras un fjordi|Baltijas jūra
+Indīgi dzeloņi|Var iekost|Elektrošoks|Apēsta var izraisīt saslimšanu|Nāvējoša, ja to apēd|Jaunpienācēja šajā jūrā
+Nav apdraudēta|Gandrīz apdraudēta|Jutīga|Apdraudēta|Kritiski apdraudēta|Izmirusi savvaļā|Izmirusi|Pārāk maz datu
+Tā medī|To medī|Līdzīgas vai radniecīgas|Kur meklēt
+Saglabāts|Es to redzēju|Pirmā palīdzība dūrienu un saindēšanās gadījumā|Kā to pazīt|Stāsts un vēsture|Padoms|Stāsti ir rakstīti grieķu un angļu valodā.|Dzimta|Parastais dziļums|Garums līdz apmēram|Statuss Sarkanajā sarakstā|Labākie mēneši|Cik bieži to reģistrē, pēc GBIF atvērtajiem datiem.|Foto: %@
+Videoklipi|Par šo zivi vēl nav video. Varat pievienot savu.|Pievienot savu video|Šo video neizdevās pievienot.|Dzēst|Tas paliek jūsu ierīcē.
+Ko jūs tagad redzat?|Plāns|Krastā|Peldēt vai snorkelēt|Maza laiva|Vējš: %lld balles pēc Boforta|Mierīgs|Mazi|Mēreni|Augsti|Dzidrs ūdens|Pērkons vai tumši negaisa mākoņi
+Izskatās labi|Uzmanieties|Palieciet krastā|Tuvumā pērkons: izejiet no ūdens un atklātā krasta.|Vējš šim plānam ir stiprs.|Viļņi šim plānam ir augsti.|Duļķainā ūdenī citi jūs neredz.|Šajā mēnesī ūdens parasti ir auksts. Valkājiet hidrotērpu un uzturieties īsu brīdi.|Ir tumšs vai satumst.|Nekas no ievadītā nerunā pretī. Pārbaudiet arī oficiālo prognozi.|Šie ir vispārīgi padomi. Tie neaizstāj oficiālo prognozi, karogu pludmalē vai glābēju.
+Jauns mēness|Augošs sirpis|Pirmais ceturksnis|Augošs mēness|Pilnmēness|Dilstošs mēness|Pēdējais ceturksnis|Dilstošs sirpis
+Atvērt Apple Kartēs|Jūs pametat Pelagos. Apple Kartes izmanto internetu.|Zvanīt 112
+Zivis, ko esmu redzējis(-usi)|Dažādas zivis: %lld|Saglabātās zivis|Atveriet zivi un pieskarieties “Es to redzēju”.|Diena|Nav norādīts|Piezīme
+Bez kontiem, reklāmām, analītikas un izsekošanas. Jūsu piezīmes, saglabātās zivis un videoklipi paliek jūsu ierīcēs.|Lietotne nekad nepieslēdzas internetam. Viss, ko redzat, ir tajā. Tikai saites, kurām pieskaraties, atver pārlūku, Kartes vai tālruni.|Tā neprasa jūsu atrašanās vietu. Reģionu izvēlaties pats(-i).|Foto, video un dati|Foto un video ir no Wikimedia Commons ar licenci, kas norādīta pie katra. To izmērs ir mainīts šai lietotnei.
+Katru dienu jauna zivs un tās stāsts.|Jūra un gadalaiks|Parastā ūdens temperatūra, saule, Mēness un mēneša zivis.|Izvēlas šī logrīka jūras reģionu.|Pasaka šodienas zivi jūsu reģionam.

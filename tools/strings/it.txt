@@ -1,0 +1,18 @@
+Pesci|Luoghi|Stato del mare|Altro
+Pesce del giorno|I più osservati questo mese|Guide e consigli|Superficie del mare abituale|Alba|Tramonto|Maree più forti|Maree più deboli|Calcolato su questo dispositivo. Non è una misura in diretta né una previsione.
+Tutti|Gruppo|Regione|Ambiente|Pesci con storie: %lld|Qui non c’è ancora nulla|Tutti i pesci registrati|Nomi e stato di altri pesci: %lld|Nome in qualsiasi lingua
+Orate e saraghi|Spigole e cernie|Cacciatori d’altura|Piccoli pesci argentati|Labridi e pesci pappagallo|Pesci piatti|Famiglia del merluzzo|Anguille e murene|Spinosi e velenosi|Forme curiose|Razze|Squali|Salmoni e trote|Fiumi e laghi
+Scogliera rocciosa|Sabbia|Prateria marina|Mare aperto|Acque profonde|Foce del fiume|Foresta di kelp|Fiume|Lago
+Egeo e Cipro|Mediterraneo centrale|Mar Nero|Atlantico iberico|Atlantico nord-orientale|Mari nordici e fiordi|Mar Baltico
+Spine velenose|Può mordere|Scossa elettrica|Può far male se mangiato|Mortale se mangiato|Nuovo arrivato in questo mare
+Rischio minimo|Quasi minacciato|Vulnerabile|In pericolo|In pericolo critico|Estinto in natura|Estinto|Dati insufficienti
+Caccia|Cacciato da|Simili o imparentati|Dove cercarlo
+Salvato|L’ho visto|Primo soccorso per punture e veleno|Come riconoscerlo|Racconto e storia|Consiglio|Le storie sono scritte in greco e in inglese.|Famiglia|Profondità abituale|Lunghezza fino a circa|Stato nella Lista Rossa|Mesi migliori|Quanto spesso viene registrato, dai dati aperti GBIF.|Foto: %@
+Filmati|Non c’è ancora un video di questo pesce. Puoi aggiungere il tuo.|Aggiungi un tuo video|Non è stato possibile aggiungere questo video.|Elimina|Questo resta sul tuo dispositivo.
+Che cosa vedi adesso?|Programma|A riva|Nuoto o snorkeling|Piccola barca|Vento: %lld Beaufort|Calme|Piccole|Moderate|Forti|Acqua limpida|Tuoni o nuvole scure di temporale
+Sembra buono|Attenzione|Resta a terra|Tuoni vicini: esci dall’acqua e lascia la costa esposta.|Il vento è forte per questo programma.|Le onde sono alte per questo programma.|Nell’acqua torbida gli altri non ti vedono.|In questo mese l’acqua è di solito fredda. Indossa una muta e resta poco.|È buio o sta facendo buio.|Nulla di ciò che hai inserito lo sconsiglia. Controlla anche le previsioni ufficiali.|Sono consigli generali. Non sostituiscono le previsioni ufficiali, la bandiera in spiaggia o il bagnino.
+Luna nuova|Luna crescente|Primo quarto|Gibbosa crescente|Luna piena|Gibbosa calante|Ultimo quarto|Luna calante
+Apri in Mappe di Apple|Esci da Pelagos. Mappe di Apple usa internet.|Chiama il 112
+Pesci che ho visto|Pesci diversi: %lld|Pesci salvati|Apri un pesce e tocca “L’ho visto”.|Giorno|Non indicato|Nota
+Niente account, pubblicità, analisi o tracciamento. Note, pesci salvati e video restano sui tuoi dispositivi.|L’app non si collega mai a internet. Tutto ciò che vedi è al suo interno. Solo i link che tocchi aprono il browser, Mappe o il telefono.|Non chiede la tua posizione. Scegli tu la regione.|Foto, video e dati|Foto e video provengono da Wikimedia Commons, con la licenza indicata accanto a ciascuno. Sono stati ridimensionati per questa app.
+Ogni giorno un nuovo pesce e la sua storia.|Mare e stagione|Temperatura abituale dell’acqua, sole, Luna e pesci del mese.|Sceglie la regione marina di questo widget.|Ti dice il pesce di oggi per la tua regione.

@@ -1,0 +1,18 @@
+Ħut|Postijiet|Stat tal-baħar|Aktar
+Il-ħuta tal-ġurnata|L-aktar li jidhru dan ix-xahar|Gwidi u pariri|Is-soltu wiċċ il-baħar|Tlugħ ix-xemx|Inżul ix-xemx|Marea akbar|Marea iżgħar|Maħdum fuq dan l-apparat. Mhux kejl dirett u lanqas tbassir.
+Kollha|Grupp|Reġjun|Ambjent|Ħut bi stejjer: %lld|Għad m’hawn xejn|Il-ħut kollu rreġistrat|Ismijiet u stat ta’ ħut ieħor: %lld|Isem bi kwalunkwe lingwa
+Sparidi|Spnott u ċerni|Kaċċaturi tal-oċean|Ħut żgħir fiddien|Tird u marżpan|Ħut ċatt|Familja tal-merluzz|Sallur u morina|Bix-xewk u velenużi|Forom kurjużi|Raj|Klieb il-baħar|Salamun u trota|Xmajjar u għadajjar
+Sikka tal-blat|Ramel|Ħaxix tal-baħar|Baħar miftuħ|Ilma fond|Bokka tax-xmara|Foresta tal-alka|Xmara|Għadira
+Eġew u Ċipru|Mediterran Ċentrali|Baħar l-Iswed|Atlantiku Iberiku|Atlantiku tal-Grigal|Ibħra Nordiċi u fjords|Baħar Baltiku
+Xewk velenuż|Jista’ jigdem|Xokk elettriku|Jista’ jmarrdek jekk jittiekel|Qattiel jekk jittiekel|Ġdid f’dan il-baħar
+L-inqas tħassib|Kważi mhedded|Vulnerabbli|Fil-periklu|F’periklu kritiku|Estint fis-selvaġġ|Estint|Ftit wisq dejta
+Jikkaċċja|Ikkaċċjat minn|Simili jew qraba|Fejn tfittex
+Salvat|Rajtu|L-ewwel għajnuna għal tingiż u avvelenament|Kif tagħrfu|Rakkont u storja|Parir|L-istejjer huma miktuba bil-Grieg u bl-Ingliż.|Familja|Fond tas-soltu|Tul sa madwar|Stat fil-Lista l-Ħamra|L-aħjar xhur|Kemm-il darba jiġi rreġistrat, minn dejta miftuħa tal-GBIF.|Ritratt ta’ %@
+Filmati|Għad m’hemmx filmat ta’ din il-ħuta. Tista’ żżid tiegħek.|Żid filmat tiegħek|Dan il-filmat ma setax jiżdied.|Ħassar|Dan jibqa’ fuq l-apparat tiegħek.
+X’qed tara issa?|Pjan|Max-xatt|Għawm jew snorkeling|Dgħajsa żgħira|Riħ: %lld Beaufort|Kalm|Żgħir|Moderat|Għoli|Ilma ċar|Ragħad jew sħab iswed tal-maltemp
+Jidher tajjeb|Oqgħod attent|Ibqa’ l-art|Ragħad fil-qrib: oħroġ mill-ilma u mix-xatt miftuħ.|Ir-riħ huwa qawwi għal dan il-pjan.|Il-mewġ huwa għoli għal dan il-pjan.|F’ilma mdardar ħaddieħor ma jarakx.|L-ilma s-soltu jkun kiesaħ dan ix-xahar. Ilbes libsa u oqgħod ftit.|Id-dlam jew qed jidlam.|Xejn minn dak li daħħalt ma jmur kontra. Ara wkoll it-tbassir uffiċjali.|Dawn huma pariri ġenerali. Ma jiħdux post it-tbassir uffiċjali, il-bandiera tal-bajja jew il-lifeguard.
+Qamar ġdid|Sliel jikber|L-ewwel kwart|Qamar jikber|Qamar kwinta|Qamar jonqos|L-aħħar kwart|Sliel jonqos
+Iftaħ f’Apple Maps|Qed toħroġ minn Pelagos. Apple Maps juża l-internet.|Ċempel 112
+Ħut li rajt|Ħut differenti: %lld|Ħut salvat|Iftaħ ħuta u miss “Rajtu”.|Jum|Mhux mogħti|Nota
+Ebda kont, riklami, analitika jew traċċar. In-noti, il-ħut salvat u l-filmati jibqgħu fuq l-apparati tiegħek.|L-app qatt ma tikkonnettja mal-internet. Dak kollu li tara jinsab fiha. Il-links li tmiss biss jiftħu l-browser, Maps jew it-telefon.|Ma titlobx fejn tinsab. Ir-reġjun tagħżlu int.|Ritratti, filmati u dejta|Ir-ritratti u l-filmati ġejjin minn Wikimedia Commons, bil-liċenzja msemmija ħdejn kull wieħed. Inbidlilhom id-daqs għal din l-app.
+Kuljum ħuta ġdida u l-istorja tagħha.|Baħar u staġun|It-temperatura tas-soltu tal-ilma, ix-xemx, il-Qamar u l-ħut tax-xahar.|Jagħżel ir-reġjun tal-baħar ta’ dan il-widget.|Jgħidlek il-ħuta tal-lum għar-reġjun tiegħek.

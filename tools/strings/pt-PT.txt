@@ -1,0 +1,18 @@
+Peixes|Locais|Estado do mar|Mais
+Peixe do dia|Os mais vistos este mês|Guias e conselhos|Superfície do mar habitual|Nascer do sol|Pôr do sol|Marés mais fortes|Marés mais fracas|Calculado neste dispositivo. Não é uma medição em direto nem uma previsão.
+Todos|Grupo|Região|Habitat natural|Peixes com histórias: %lld|Ainda não há nada aqui|Todos os peixes registados|Nomes e estado de mais peixes: %lld|Nome em qualquer língua
+Douradas e sargos|Robalos e garoupas|Caçadores do oceano|Pequenos peixes prateados|Bodiões e peixes-papagaio|Peixes-chatos|Família do bacalhau|Enguias e moreias|Espinhosos e venenosos|Formas curiosas|Raias|Tubarões|Salmões e trutas|Rios e lagos
+Recife rochoso|Areia|Pradaria marinha|Mar aberto|Águas profundas|Foz do rio|Floresta de kelp|Rio|Lago
+Egeu e Chipre|Mediterrâneo central|Mar Negro|Atlântico ibérico|Atlântico Nordeste|Mares nórdicos e fiordes|Mar Báltico
+Espinhos venenosos|Pode morder|Choque elétrico|Pode fazer mal se for comido|Mortal se for comido|Recém-chegado a este mar
+Pouco preocupante|Quase ameaçado|Vulnerável|Em perigo|Em perigo crítico|Extinto na natureza|Extinto|Dados insuficientes
+Caça|Caçado por|Semelhantes ou aparentados|Onde procurar
+Guardado|Eu vi|Primeiros socorros para picadas e veneno|Como reconhecê-lo|Relato e história|Conselho|As histórias estão escritas em grego e inglês.|Família|Profundidade habitual|Comprimento até cerca de|Estado na Lista Vermelha|Melhores meses|Com que frequência é registado, segundo dados abertos do GBIF.|Fotografia: %@
+Vídeo|Ainda não há vídeo deste peixe. Pode adicionar o seu.|Adicionar o seu vídeo|Não foi possível adicionar este vídeo.|Apagar|Isto fica no seu dispositivo.
+O que vê agora?|Plano|Na costa|Nadar ou snorkeling|Barco pequeno|Vento: %lld Beaufort|Calmas|Pequenas|Moderadas|Fortes|Água limpa|Trovoada ou nuvens escuras
+Parece bem|Cuidado|Fique em terra|Trovoada perto: saia da água e da costa aberta.|O vento está forte para este plano.|As ondas estão altas para este plano.|Em água turva os outros não o veem.|A água costuma estar fria neste mês. Use fato e fique pouco tempo.|Está escuro ou a escurecer.|Nada do que indicou o desaconselha. Veja também a previsão oficial.|São conselhos gerais. Não substituem a previsão oficial, a bandeira da praia ou o nadador-salvador.
+Lua nova|Lua crescente|Quarto crescente|Gibosa crescente|Lua cheia|Gibosa minguante|Quarto minguante|Lua minguante
+Abrir no Mapas da Apple|Vai sair do Pelagos. O Mapas da Apple usa a internet.|Ligar 112
+Peixes que já vi|Peixes diferentes: %lld|Peixes guardados|Abra um peixe e toque em “Eu vi”.|Dia|Não indicado|Nota
+Sem contas, anúncios, análises nem rastreio. As suas notas, peixes guardados e vídeos ficam nos seus dispositivos.|A app nunca se liga à internet. Tudo o que vê está dentro dela. Só as ligações em que toca abrem o navegador, o Mapas ou o telefone.|Não pede a sua localização. É você que escolhe a região.|Fotografias, vídeos e dados|As fotografias e os vídeos vêm do Wikimedia Commons, com a licença indicada ao lado de cada um. Foram redimensionados para esta app.
+Um novo peixe e a sua história todos os dias.|Mar e estação|Temperatura habitual da água, sol, Lua e peixes do mês.|Escolhe a região marinha deste widget.|Diz-lhe o peixe de hoje na sua região.

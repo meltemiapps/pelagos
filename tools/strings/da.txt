@@ -1,0 +1,18 @@
+Fisk|Steder|Havtjek|Mere
+Dagens fisk|Mest set denne måned|Guider og råd|Normal havoverflade|Solopgang|Solnedgang|Større tidevand|Mindre tidevand|Beregnet på denne enhed. Ikke en aktuel måling og ikke en prognose.
+Alle|Gruppe|Område|Levested|Fisk med historier: %lld|Intet her endnu|Alle registrerede fisk|Navne og status for flere fisk: %lld|Navn på ethvert sprog
+Havrudefisk|Bars og havabborrer|Havets jægere|Små sølvfisk|Læbefisk og papegøjefisk|Fladfisk|Torskefamilien|Ål og muræner|Piggede og giftige|Sære former|Rokker|Hajer|Laks og ørred|Floder og søer
+Klipperev|Sandbund|Havgræs|Åbent hav|Dybt vand|Flodmunding|Tangskov|Flod|Sø
+Ægæerhavet og Cypern|Det centrale Middelhav|Sortehavet|Iberiske Atlanterhav|Nordøstatlanten|Nordiske have og fjorde|Østersøen
+Giftige pigge|Kan bide|Elektrisk stød|Kan gøre dig syg, hvis den spises|Dødelig at spise|Nytilkommen i dette hav
+Livskraftig|Næsten truet|Sårbar|Truet|Kritisk truet|Uddød i naturen|Uddød|For få data
+Den jager|Jages af|Lignende eller beslægtet|Hvor du kan lede
+Gemt|Jeg så den|Førstehjælp ved stik og gift|Sådan kender du den|Fortælling og historie|Råd|Historierne er skrevet på græsk og engelsk.|Familie|Normal dybde|Længde op til cirka|Status på rødlisten|Bedste måneder|Hvor ofte den registreres, fra åbne GBIF-data.|Foto af %@
+Videoer|Der er endnu ingen video af denne fisk. Du kan tilføje din egen.|Tilføj din egen video|Videoen kunne ikke tilføjes.|Slet|Dette bliver på din enhed.
+Hvad ser du nu?|Plan|Ved kysten|Svømme eller snorkle|Lille båd|Vind: %lld Beaufort|Roligt|Små|Moderate|Høje|Klart vand|Torden eller mørke uvejrsskyer
+Ser godt ud|Pas på|Bliv på land|Torden i nærheden: forlad vandet og den åbne kyst.|Vinden er kraftig til denne plan.|Bølgerne er høje til denne plan.|I uklart vand kan andre ikke se dig.|Vandet er som regel koldt denne måned. Brug dragt, og gør det kort.|Det er mørkt eller ved at blive mørkt.|Intet af det, du angav, taler imod. Tjek også den officielle prognose.|Dette er generelle råd. De erstatter ikke en officiel prognose, flaget på stranden eller en livredder.
+Nymåne|Tiltagende halvmåne|Første kvarter|Tiltagende måne|Fuldmåne|Aftagende måne|Sidste kvarter|Aftagende halvmåne
+Åbn i Apple Kort|Du forlader Pelagos. Apple Kort bruger internettet.|Ring 112
+Fisk, jeg har set|Forskellige fisk: %lld|Gemte fisk|Åbn en fisk, og tryk på “Jeg så den”.|Dag|Ikke angivet|Notat
+Ingen konti, ingen reklamer, ingen analyse og ingen sporing. Dine noter, gemte fisk og videoer bliver på dine enheder.|Appen går aldrig på internettet. Alt, hvad du ser, ligger i den. Kun links, du trykker på, åbner browseren, Kort eller telefonen.|Den beder ikke om din placering. Du vælger selv området.|Fotos, videoer og data|Fotos og videoer kommer fra Wikimedia Commons under den licens, der står ved siden af. De er tilpasset i størrelse til denne app.
+En ny fisk og dens historie hver dag.|Hav og sæson|Normal vandtemperatur, sol, måne og månedens fisk.|Vælger havområdet for denne widget.|Fortæller dig dagens fisk for dit område.

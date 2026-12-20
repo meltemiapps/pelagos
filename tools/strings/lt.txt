@@ -1,0 +1,18 @@
+Žuvys|Vietos|Jūros būklė|Daugiau
+Dienos žuvis|Dažniausiai matomos šį mėnesį|Vadovai ir patarimai|Įprastas jūros paviršius|Saulėtekis|Saulėlydis|Didesni potvyniai ir atoslūgiai|Mažesni potvyniai ir atoslūgiai|Apskaičiuota šiame įrenginyje. Tai nėra tiesioginis matavimas ar prognozė.
+Visos|Grupė|Regionas|Buveinė|Žuvys su istorijomis: %lld|Čia dar nieko nėra|Visos užfiksuotos žuvys|Kitų žuvų pavadinimai ir būklė: %lld|Pavadinimas bet kuria kalba
+Jūriniai karšiai|Vilkešeriai ir grūperiai|Vandenyno medžiotojai|Mažos sidabrinės žuvys|Lūpažuvės ir papūgžuvės|Plekšniažuvės|Menkių šeima|Unguriai ir murenos|Dygliuotos ir nuodingos|Keistos formos|Rajos|Rykliai|Lašišos ir upėtakiai|Upės ir ežerai
+Uolėtas rifas|Smėlis|Jūržolės|Atvira jūra|Gilus vanduo|Upės žiotys|Rudadumblių miškas|Upė|Ežeras
+Egėjo jūra ir Kipras|Centrinė Viduržemio jūra|Juodoji jūra|Iberijos Atlantas|Šiaurės rytų Atlantas|Šiaurės jūros ir fjordai|Baltijos jūra
+Nuodingi dygliai|Gali įkąsti|Elektros smūgis|Suvalgius gali susargdinti|Suvalgius mirtina|Naujakurė šioje jūroje
+Nekelianti susirūpinimo|Beveik gresia pavojus|Pažeidžiama|Nykstanti|Kritiškai nykstanti|Išnykusi laukinėje gamtoje|Išnykusi|Per mažai duomenų
+Ji medžioja|Ją medžioja|Panašios ar giminingos|Kur ieškoti
+Įrašyta|Mačiau ją|Pirmoji pagalba įgėlus ir apsinuodijus|Kaip ją atpažinti|Pasakojimas ir istorija|Patarimas|Istorijos parašytos graikų ir anglų kalbomis.|Šeima|Įprastas gylis|Ilgis maždaug iki|Būklė Raudonajame sąraše|Geriausi mėnesiai|Kaip dažnai ji fiksuojama, pagal atvirus GBIF duomenis.|Nuotrauka: %@
+Vaizdo įrašai|Šios žuvies vaizdo įrašo dar nėra. Galite pridėti savo.|Pridėti savo vaizdo įrašą|Šio vaizdo įrašo pridėti nepavyko.|Ištrinti|Tai lieka jūsų įrenginyje.
+Ką matote dabar?|Planas|Ant kranto|Plaukti ar nardyti su vamzdeliu|Maža valtis|Vėjas: %lld balai pagal Bofortą|Ramu|Mažos|Vidutinės|Aukštos|Skaidrus vanduo|Griaustinis ar tamsūs audros debesys
+Atrodo gerai|Būkite atsargūs|Likite krante|Netoliese griaudėja: išlipkite iš vandens ir palikite atvirą krantą.|Vėjas šiam planui stiprus.|Bangos šiam planui aukštos.|Drumstame vandenyje kiti jūsų nemato.|Šį mėnesį vanduo paprastai šaltas. Vilkėkite hidrokostiumą ir būkite trumpai.|Tamsu arba temsta.|Niekas iš to, ką įvedėte, tam neprieštarauja. Pažiūrėkite ir oficialią prognozę.|Tai bendri patarimai. Jie nepakeičia oficialios prognozės, vėliavos paplūdimyje ar gelbėtojo.
+Jaunatis|Augantis pjautuvas|Priešpilnis|Augantis mėnulis|Pilnatis|Dylantis mėnulis|Delčia|Dylantis pjautuvas
+Atidaryti „Apple“ žemėlapiuose|Išeinate iš „Pelagos“. „Apple“ žemėlapiai naudoja internetą.|Skambinti 112
+Žuvys, kurias mačiau|Skirtingos žuvys: %lld|Įrašytos žuvys|Atidarykite žuvį ir palieskite „Mačiau ją“.|Diena|Nenurodyta|Pastaba
+Jokių paskyrų, reklamos, analizės ar sekimo. Jūsų pastabos, įrašytos žuvys ir vaizdo įrašai lieka jūsų įrenginiuose.|Programa niekada nesijungia prie interneto. Viskas, ką matote, yra joje. Tik paliestos nuorodos atidaro naršyklę, žemėlapius ar telefoną.|Ji neprašo jūsų vietos. Regioną pasirenkate patys.|Nuotraukos, vaizdo įrašai ir duomenys|Nuotraukos ir vaizdo įrašai yra iš „Wikimedia Commons“ pagal prie kiekvieno nurodytą licenciją. Šiai programai pakeistas jų dydis.
+Kasdien nauja žuvis ir jos istorija.|Jūra ir metų laikas|Įprasta vandens temperatūra, saulė, Mėnulis ir mėnesio žuvys.|Parenka šio valdiklio jūros regioną.|Pasako šiandienos žuvį jūsų regionui.

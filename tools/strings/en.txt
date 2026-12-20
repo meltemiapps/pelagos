@@ -1,0 +1,18 @@
+Fish|Places|Sea check|More
+Fish of the day|Seen most in this month|Guides and advice|Usual sea surface|Sunrise|Sunset|Larger tides|Smaller tides|Worked out on this device. Not a live measurement or a forecast.
+All|Group|Region|Habitat|Fish with stories: %lld|Nothing here yet|All recorded fish|Names and status of more fish: %lld|Name in any language
+Sea breams|Bass and groupers|Ocean hunters|Small silver fish|Wrasses and parrotfish|Flatfish|Cod family|Eels|Spiny and venomous|Curious shapes|Rays|Sharks|Salmon and trout|Rivers and lakes
+Rocky reef|Sand|Seagrass|Open sea|Deep water|River mouth|Kelp forest|River|Lake
+Aegean and Cyprus|Central Mediterranean|Black Sea|Iberian Atlantic|Northeast Atlantic|Nordic seas and fjords|Baltic Sea
+Venomous spines|Can bite|Electric shock|Can make you ill if eaten|Deadly to eat|Newcomer to this sea
+Least concern|Near threatened|Vulnerable|Endangered|Critically endangered|Extinct in the wild|Extinct|Too little data
+It hunts|Hunted by|Similar or related|Where to look
+Saved|I saw it|First aid for stings and poison|How to know it|Story and history|Advice|The stories are written in Greek and English.|Family|Usual depth|Length up to about|Red List status|Best months|How often people record it, from open GBIF data.|Photo of %@
+Video|No video for this fish yet. You can add your own.|Add your own clip|This clip could not be added.|Delete|This stays on your device.
+What do you see now?|Plan|On the shore|Swim or snorkel|Small boat|Wind: %lld Beaufort|Calm|Small|Moderate|Rough|Clear water|Thunder or dark storm clouds
+Looks good|Take care|Stay ashore|Thunder nearby: leave the water and the open shore.|The wind is strong for this plan.|The waves are high for this plan.|In cloudy water others cannot see you.|The water is usually cold this month. Wear a suit and keep it short.|It is dark or getting dark.|Nothing you entered speaks against it. Check the official forecast too.|This is general advice. It does not replace an official forecast, a flag on the beach or a lifeguard.
+New moon|Waxing crescent|First quarter|Waxing gibbous|Full moon|Waning gibbous|Last quarter|Waning crescent
+Open in Apple Maps|This leaves Pelagos. Apple Maps uses the internet.|Call 112
+Fish I have seen|Different fish: %lld|Saved fish|Open a fish and tap “I saw it”.|Day|Not given|Note
+No accounts, no adverts, no analytics and no tracking. Your notes, saved fish and clips stay on your devices.|The app never connects to the internet. Everything you see is inside it. Only links you tap open your browser, Maps or the phone.|It does not ask for your location. You choose the region yourself.|Photos, videos and data|Photos and videos come from Wikimedia Commons, under the licence named beside each one. They were resized for this app.
+A new fish and its story every day.|Sea and season|Usual water temperature, sun, Moon and the fish of this month.|Chooses the sea region of this widget.|Tells you today’s fish for your region.

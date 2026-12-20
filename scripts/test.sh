@@ -1,12 +1,17 @@
 #!/usr/bin/env bash
-# Runs the tests on this project's own simulator, then shuts it down.
+# Runs the unit and UI tests on this project's own simulators, one device at a time.
+#   test.sh                 iPhone, then iPad
+#   test.sh "Pelagos iPad"  one device; more arguments go to xcodebuild, such as -only-testing:PelagosUITests
 set -uo pipefail
 source "$(dirname "$0")/env.sh"
-bash "$ROOT/scripts/simulator.sh" >/dev/null || exit 1
 cd "$ROOT" && xcodegen generate --quiet || exit 1
-N="Pelagos iPhone"; LOG="$BUILD/logs/test.log"; RES="$BUILD/results/test.xcresult"; rm -rf "$RES"
-# DVTSimulatorSetLocation points Xcode at the simulators in build/.
-xcodebuild test "${XC_PATHS[@]}" "-DVTSimulatorSetLocation=$DEVICES" -scheme Pelagos -destination "platform=iOS Simulator,name=$N" -parallel-testing-enabled NO -resultBundlePath "$RES" "$@" > "$LOG" 2>&1; S=$?
-grep -E "error:|warning:|Executed [0-9]+ test|Test run with|\*\* " "$LOG" | sort -u | head -40
-sim shutdown "$N" 2>/dev/null
+NAMES=("${1:-Pelagos iPhone}"); [ $# = 0 ] && NAMES+=("Pelagos iPad"); shift 2>/dev/null
+S=0
+for n in "${NAMES[@]}"; do
+  T="$(echo "$n" | tr ' ' '-')"; LOG="$BUILD/logs/test-$T.log"; RES="$BUILD/results/$T.xcresult"; rm -rf "$RES"; mkdir -p "$BUILD/results"
+  # DVTSimulatorSetLocation points Xcode at the simulators in build/.
+  xcodebuild test "${XC_PATHS[@]}" "-DVTSimulatorSetLocation=$DEVICES" -scheme Pelagos -destination "platform=iOS Simulator,name=$n" -parallel-testing-enabled NO -resultBundlePath "$RES" "$@" > "$LOG" 2>&1 || S=1
+  echo "== $n"; grep -E "(error|warning): |Executed [0-9]+ tests|\*\* |skipped \(|Test Case .* failed" "$LOG" | grep -v 'appintentsmetadataprocessor' | sort -u | cut -c1-400 | head -60
+  sim shutdown "$n" 2>/dev/null
+done
 exit $S

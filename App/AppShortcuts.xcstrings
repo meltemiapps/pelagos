@@ -1,0 +1,221 @@
+{
+ "sourceLanguage": "en",
+ "strings": {
+  "Fish of the day in ${applicationName}": {
+   "extractionState": "manual",
+   "localizations": {
+    "be": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Рыба дня ${applicationName}"
+     }
+    },
+    "bg": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Риба на деня ${applicationName}"
+     }
+    },
+    "bs": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Riba dana ${applicationName}"
+     }
+    },
+    "ca": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Peix del dia ${applicationName}"
+     }
+    },
+    "cs": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ryba dne ${applicationName}"
+     }
+    },
+    "da": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dagens fisk ${applicationName}"
+     }
+    },
+    "de": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fisch des Tages ${applicationName}"
+     }
+    },
+    "el": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Το ψάρι της ημέρας ${applicationName}"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fish of the day in ${applicationName}"
+     }
+    },
+    "es": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pez del día ${applicationName}"
+     }
+    },
+    "et": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Päeva kala ${applicationName}"
+     }
+    },
+    "fi": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Päivän kala ${applicationName}"
+     }
+    },
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Poisson du jour ${applicationName}"
+     }
+    },
+    "ga": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Iasc an lae ${applicationName}"
+     }
+    },
+    "hr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Riba dana ${applicationName}"
+     }
+    },
+    "hu": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "A nap hala ${applicationName}"
+     }
+    },
+    "is": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fiskur dagsins ${applicationName}"
+     }
+    },
+    "it": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Pesce del giorno ${applicationName}"
+     }
+    },
+    "lt": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dienos žuvis ${applicationName}"
+     }
+    },
+    "lv": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dienas zivs ${applicationName}"
+     }
+    },
+    "mk": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Риба на денот ${applicationName}"
+     }
+    },
+    "mt": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Il-ħuta tal-ġurnata ${applicationName}"
+     }
+    },
+    "nb": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dagens fisk ${applicationName}"
+     }
+    },
+    "nl": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vis van de dag ${applicationName}"
+     }
+    },
+    "pl": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ryba dnia ${applicationName}"
+     }
+    },
+    "pt-PT": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Peixe do dia ${applicationName}"
+     }
+    },
+    "ro": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Peștele zilei ${applicationName}"
+     }
+    },
+    "ru": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Рыба дня ${applicationName}"
+     }
+    },
+    "sk": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ryba dňa ${applicationName}"
+     }
+    },
+    "sl": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Riba dneva ${applicationName}"
+     }
+    },
+    "sq": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Peshku i ditës ${applicationName}"
+     }
+    },
+    "sr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Риба дана ${applicationName}"
+     }
+    },
+    "sv": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dagens fisk ${applicationName}"
+     }
+    },
+    "tr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Günün balığı ${applicationName}"
+     }
+    },
+    "uk": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Риба дня ${applicationName}"
+     }
+    }
+   }
+  }
+ },
+ "version": "1.0"
+}

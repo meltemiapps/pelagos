@@ -1,0 +1,18 @@
+Fiskar|Staðir|Sjókönnun|Meira
+Fiskur dagsins|Mest séð í þessum mánuði|Leiðbeiningar og ráð|Venjulegt yfirborð sjávar|Sólarupprás|Sólsetur|Meiri sjávarföll|Minni sjávarföll|Reiknað í þessu tæki. Hvorki mæling í rauntíma né spá.
+Allt|Hópur|Svæði|Búsvæði|Fiskar með sögum: %lld|Ekkert hér enn|Allir skráðir fiskar|Nöfn og staða fleiri fiska: %lld|Nafn á hvaða tungumáli sem er
+Flekkjafiskar|Vartarar og grúpurar|Veiðifiskar úthafsins|Smáir silfurfiskar|Varafiskar og páfafiskar|Flatfiskar|Þorskaætt|Álar og múrenur|Gaddaðir og eitraðir|Skrýtin form|Skötur|Hákarlar|Lax og silungur|Ár og vötn
+Klettarif|Sandbotn|Sjávargras|Opið haf|Djúpsjór|Árós|Þaraskógur|Á|Stöðuvatn
+Eyjahaf og Kýpur|Mitt Miðjarðarhaf|Svartahaf|Íberíska Atlantshaf|Norðaustur-Atlantshaf|Norræn höf og firðir|Eystrasalt
+Eitraðir gaddar|Getur bitið|Rafstuð|Getur valdið veikindum ef hann er borðaður|Banvænn til átu|Nýbúi í þessum sjó
+Ekki í hættu|Í yfirvofandi hættu|Í nokkurri hættu|Í hættu|Í bráðri hættu|Útdauður í náttúrunni|Útdauður|Of lítil gögn
+Hann veiðir|Veiddur af|Líkir eða skyldir|Hvar á að leita
+Vistað|Ég sá hann|Skyndihjálp við stungum og eitri|Hvernig á að þekkja hann|Sögn og saga|Ráð|Sögurnar eru skrifaðar á grísku og ensku.|Ætt|Venjulegt dýpi|Lengd allt að um|Staða á válista|Bestu mánuðir|Hversu oft hann er skráður, úr opnum gögnum GBIF.|Mynd af %@
+Myndbönd|Ekkert myndband er enn af þessum fiski. Þú getur bætt við þínu eigin.|Bæta við eigin myndbandi|Ekki tókst að bæta myndbandinu við.|Eyða|Þetta verður áfram í tækinu þínu.
+Hvað sérðu núna?|Áætlun|Við ströndina|Synda eða snorkla|Lítill bátur|Vindur: %lld Beaufort|Lygnt|Litlar|Miðlungs|Háar|Tær sjór|Þrumur eða dökk óveðursský
+Lítur vel út|Farðu varlega|Vertu í landi|Þrumuveður nálægt: farðu úr vatninu og af opinni strönd.|Vindurinn er sterkur fyrir þessa áætlun.|Öldurnar eru háar fyrir þessa áætlun.|Í gruggugum sjó sjá aðrir þig ekki.|Sjórinn er oftast kaldur í þessum mánuði. Notaðu galla og vertu stutt.|Það er dimmt eða að dimma.|Ekkert sem þú skráðir mælir gegn því. Athugaðu líka opinbera spá.|Þetta eru almenn ráð. Þau koma ekki í stað opinberrar spár, fána á strönd eða strandvarðar.
+Nýtt tungl|Vaxandi sigð|Fyrsta kvartil|Vaxandi tungl|Fullt tungl|Minnkandi tungl|Síðasta kvartil|Minnkandi sigð
+Opna í Apple Maps|Þú ferð úr Pelagos. Apple Maps notar netið.|Hringja í 112
+Fiskar sem ég hef séð|Ólíkir fiskar: %lld|Vistaðir fiskar|Opnaðu fisk og ýttu á „Ég sá hann“.|Dagur|Ekki gefið upp|Athugasemd
+Engir aðgangar, engar auglýsingar, engin greining og engin rakning. Glósur, vistaðir fiskar og myndbönd verða áfram í tækjunum þínum.|Forritið tengist aldrei netinu. Allt sem þú sérð er í því. Aðeins tenglar sem þú ýtir á opna vafrann, kort eða símann.|Það biður ekki um staðsetningu þína. Þú velur svæðið sjálf(ur).|Myndir, myndbönd og gögn|Myndir og myndbönd eru frá Wikimedia Commons með leyfinu sem nefnt er við hlið hvers og eins. Stærð þeirra var breytt fyrir forritið.
+Nýr fiskur og saga hans á hverjum degi.|Haf og árstíð|Venjulegur sjávarhiti, sól, tungl og fiskar mánaðarins.|Velur hafsvæði þessarar græju.|Segir þér fisk dagsins á þínu svæði.

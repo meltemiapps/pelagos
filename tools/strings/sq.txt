@@ -1,0 +1,18 @@
+Peshq|Vende|Deti|Më shumë
+Peshku i ditës|Më të parët këtë muaj|Udhëzues dhe këshilla|Sipërfaqja e zakonshme e detit|Lindja e diellit|Perëndimi i diellit|Batica më të mëdha|Batica më të vogla|Llogaritur në këtë pajisje. Nuk është matje e drejtpërdrejtë as parashikim.
+Të gjithë|Grupi|Zona|Habitati|Peshq me histori: %lld|Ende asgjë këtu|Të gjithë peshqit e regjistruar|Emrat dhe gjendja e peshqve të tjerë: %lld|Emri në çdo gjuhë
+Sparidet|Levrekë dhe kernia|Gjuetarët e oqeanit|Peshq të vegjël të argjendtë|Buzorë dhe peshq papagall|Peshq të sheshtë|Familja e merlucit|Ngjala dhe murena|Me gjemba dhe helmues|Forma të çuditshme|Raja|Peshkaqenë|Salmonë dhe trofta|Lumenj dhe liqene
+Shkëmb nënujor|Rërë|Bar deti|Det i hapur|Ujë i thellë|Grykëderdhje|Pyll algash|Lumë|Liqen
+Egjeu dhe Qiproja|Mesdheu Qendror|Deti i Zi|Atlantiku Iberik|Atlantiku Verilindor|Detet nordike dhe fjordet|Deti Baltik
+Gjemba helmues|Mund të kafshojë|Goditje elektrike|Mund t’ju sëmurë nëse hahet|Vdekjeprurës nëse hahet|I ardhur në këtë det
+Shqetësimi më i vogël|Pothuaj i kërcënuar|I cenueshëm|I rrezikuar|I rrezikuar kritikisht|I zhdukur në natyrë|I zhdukur|Shumë pak të dhëna
+Gjuan|E gjuajnë|Të ngjashëm ose të afërt|Ku ta kërkoni
+U ruajt|E pashë|Ndihma e parë për thumbime dhe helmim|Si ta njihni|Rrëfim dhe histori|Këshillë|Historitë janë shkruar në greqisht dhe anglisht.|Familja|Thellësia e zakonshme|Gjatësia deri rreth|Gjendja në Listën e Kuqe|Muajt më të mirë|Sa shpesh regjistrohet, nga të dhënat e hapura të GBIF.|Foto e %@
+Video|Ende nuk ka video për këtë peshk. Mund të shtoni tuajën.|Shto videon tënde|Kjo video nuk mund të shtohej.|Fshi|Kjo mbetet në pajisjen tuaj.
+Çfarë shihni tani?|Plani|Në breg|Not ose snorkel|Varkë e vogël|Era: %lld Beaufort|Qetë|Të vogla|Mesatare|Të larta|Ujë i kthjellët|Bubullima ose re të errëta stuhie
+Duket mirë|Kini kujdes|Qëndroni në tokë|Bubullima afër: dilni nga uji dhe largohuni nga bregu i hapur.|Era është e fortë për këtë plan.|Dallgët janë të larta për këtë plan.|Në ujë të turbullt të tjerët nuk ju shohin.|Uji zakonisht është i ftohtë këtë muaj. Vishni kostum dhe qëndroni pak.|Është errët ose po erret.|Asgjë nga ato që futët nuk flet kundër. Shihni edhe parashikimin zyrtar.|Këto janë këshilla të përgjithshme. Nuk zëvendësojnë parashikimin zyrtar, flamurin në plazh ose rojën e plazhit.
+Hënë e re|Drapër në rritje|Çereku i parë|Hënë në rritje|Hënë e plotë|Hënë në zbritje|Çereku i fundit|Drapër në zbritje
+Hap në Apple Maps|Po dilni nga Pelagos. Apple Maps përdor internetin.|Telefono 112
+Peshq që kam parë|Peshq të ndryshëm: %lld|Peshq të ruajtur|Hapni një peshk dhe prekni “E pashë”.|Dita|Nuk është dhënë|Shënim
+Pa llogari, pa reklama, pa analiza dhe pa gjurmim. Shënimet, peshqit e ruajtur dhe videot mbeten në pajisjet tuaja.|Aplikacioni nuk lidhet kurrë me internetin. Gjithçka që shihni është brenda tij. Vetëm lidhjet që prekni hapin shfletuesin, Maps ose telefonin.|Nuk kërkon vendndodhjen tuaj. Zonën e zgjidhni vetë.|Foto, video dhe të dhëna|Fotot dhe videot vijnë nga Wikimedia Commons, me licencën e shënuar pranë secilës. Madhësia u ndryshua për këtë aplikacion.
+Çdo ditë një peshk i ri dhe historia e tij.|Deti dhe stina|Temperatura e zakonshme e ujit, dielli, Hëna dhe peshqit e muajit.|Zgjedh zonën detare të këtij widget-i.|Ju tregon peshkun e sotëm për zonën tuaj.

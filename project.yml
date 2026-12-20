@@ -1,38 +1,145 @@
 name: Pelagos
 options:
   bundleIdPrefix: uk.co.meltemiapps
-  deploymentTarget: {iOS: "26.0", watchOS: "26.0"}
+  deploymentTarget: {iOS: "18.0", watchOS: "11.0"}
   developmentLanguage: en
+  createIntermediateGroups: true
+
+configFiles: {Debug: Config/App.xcconfig, Release: Config/App.xcconfig}
+
+packages:
+  PelagosCore: {path: PelagosCore}
+
 settings:
   base:
     SWIFT_VERSION: "6.0"
-    MARKETING_VERSION: 0.1.0
-    CURRENT_PROJECT_VERSION: 1
-    GENERATE_INFOPLIST_FILE: YES
-    INFOPLIST_KEY_CFBundleDisplayName: Pelagos
+    SWIFT_STRICT_CONCURRENCY: complete
+    SWIFT_TREAT_WARNINGS_AS_ERRORS: YES
+    CODE_SIGN_STYLE: Automatic
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+    ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS: NO
+
+x-info: &info
+  CFBundleDisplayName: $(APP_DISPLAY_NAME)
+  CFBundleShortVersionString: $(MARKETING_VERSION)
+  CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+  ITSAppUsesNonExemptEncryption: false
+  NSHumanReadableCopyright: "© 2026 Meltemi Apps Ltd. GPL-3.0-or-later."
+
 targets:
   Pelagos:
     type: application
     platform: iOS
-    sources: [App]
-    dependencies: [{target: PelagosWatch}]
+    sources: [App, Shared, SharedApp, {path: LICENSE, buildPhase: resources}]
+    dependencies:
+      - package: PelagosCore
+      - target: PelagosWidgets
+      - target: PelagosWatch
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: uk.co.meltemiapps.pelagos
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID)
         TARGETED_DEVICE_FAMILY: "1,2"
-        INFOPLIST_KEY_UILaunchScreen_Generation: YES
-    scheme: {testTargets: [PelagosTests]}
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    entitlements:
+      path: Config/App.entitlements
+      properties:
+        com.apple.security.application-groups: [group.$(APP_ID)]
+    info:
+      path: Config/Info/App.plist
+      properties:
+        <<: *info
+        LSApplicationCategoryType: public.app-category.reference
+        CFBundleURLTypes: [{CFBundleURLName: $(APP_ID), CFBundleURLSchemes: [pelagos]}]
+        UILaunchScreen: {UIColorName: LaunchBackground}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+
+  PelagosWidgets:
+    type: app-extension
+    platform: iOS
+    sources: [Widgets, WidgetsShared, Shared]
+    dependencies: [{package: PelagosCore}]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).widgets
+        TARGETED_DEVICE_FAMILY: "1,2"
+    entitlements:
+      path: Config/Widgets.entitlements
+      properties: {com.apple.security.application-groups: [group.$(APP_ID)]}
+    info:
+      path: Config/Info/Widgets.plist
+      properties:
+        <<: *info
+        NSExtension: {NSExtensionPointIdentifier: com.apple.widgetkit-extension}
+
   PelagosWatch:
     type: application
     platform: watchOS
-    sources: [Watch]
+    sources: [Watch, Shared, SharedApp]
+    dependencies:
+      - package: PelagosCore
+      - target: PelagosWatchWidgets
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: uk.co.meltemiapps.pelagos.watchkitapp
-        INFOPLIST_KEY_WKCompanionAppBundleIdentifier: uk.co.meltemiapps.pelagos
-    scheme: {}
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).watchkitapp
+        TARGETED_DEVICE_FAMILY: "4"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SKIP_INSTALL: YES
+    entitlements:
+      path: Config/Watch.entitlements
+      properties: {com.apple.security.application-groups: [group.$(APP_ID)]}
+    info:
+      path: Config/Info/Watch.plist
+      properties:
+        <<: *info
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: $(APP_ID)
+
+  PelagosWatchWidgets:
+    type: app-extension
+    platform: watchOS
+    sources: [WatchWidgets, WidgetsShared, Shared]
+    dependencies: [{package: PelagosCore}]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).watchkitapp.widgets
+        TARGETED_DEVICE_FAMILY: "4"
+    entitlements:
+      path: Config/WatchWidgets.entitlements
+      properties: {com.apple.security.application-groups: [group.$(APP_ID)]}
+    info:
+      path: Config/Info/WatchWidgets.plist
+      properties:
+        <<: *info
+        NSExtension: {NSExtensionPointIdentifier: com.apple.widgetkit-extension}
+
   PelagosTests:
     type: bundle.unit-test
     platform: iOS
-    sources: [Tests]
+    sources: [Tests, PelagosCore/Tests/PelagosCoreTests]
+    dependencies: [{target: Pelagos}, {package: PelagosCore}]
+    settings: {base: {PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).tests, GENERATE_INFOPLIST_FILE: YES}}
+
+  PelagosUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
     dependencies: [{target: Pelagos}]
+    settings: {base: {PRODUCT_BUNDLE_IDENTIFIER: $(APP_ID).uitests, GENERATE_INFOPLIST_FILE: YES}}
+
+schemes:
+  Pelagos:
+    build:
+      targets: {Pelagos: all, PelagosTests: [test], PelagosUITests: [test]}
+    test:
+      targets: [{name: PelagosTests, parallelizable: false}, {name: PelagosUITests, parallelizable: false}]
+    archive: {config: Release}
+  PelagosWatch:
+    build:
+      targets: {PelagosWatch: all}

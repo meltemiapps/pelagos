@@ -1,0 +1,18 @@
+Pești|Locuri|Starea mării|Mai mult
+Peștele zilei|Cei mai văzuți luna aceasta|Ghiduri și sfaturi|Suprafața obișnuită a mării|Răsărit|Apus|Maree mai mari|Maree mai mici|Calculat pe acest dispozitiv. Nu este o măsurătoare în timp real și nici o prognoză.
+Toți|Grup|Zonă|Habitat|Pești cu povești: %lld|Încă nu e nimic aici|Toți peștii înregistrați|Numele și starea altor pești: %lld|Nume în orice limbă
+Sparide|Lupi de mare și grouperi|Vânătorii oceanului|Pești mici argintii|Buzați și pești-papagal|Pești plați|Familia codului|Anghile și murene|Cu țepi și veninoși|Forme ciudate|Pisici de mare|Rechini|Somoni și păstrăvi|Râuri și lacuri
+Recif stâncos|Nisip|Iarbă de mare|Larg|Apă adâncă|Gura râului|Pădure de alge|Râu|Lac
+Marea Egee și Cipru|Mediterana Centrală|Marea Neagră|Atlanticul Iberic|Atlanticul de Nord-Est|Mările nordice și fiordurile|Marea Baltică
+Țepi veninoși|Poate mușca|Șoc electric|Vă poate îmbolnăvi dacă îl mâncați|Mortal dacă este mâncat|Nou-venit în această mare
+Risc scăzut|Aproape amenințat|Vulnerabil|În pericol|În pericol critic|Dispărut în sălbăticie|Dispărut|Prea puține date
+Vânează|Vânat de|Asemănători sau înrudiți|Unde să căutați
+Salvat|L-am văzut|Prim ajutor pentru înțepături și otrăvire|Cum îl recunoașteți|Poveste și istorie|Sfat|Poveștile sunt scrise în greacă și engleză.|Familie|Adâncime obișnuită|Lungime până la circa|Starea pe Lista Roșie|Cele mai bune luni|Cât de des este înregistrat, din datele deschise GBIF.|Fotografie: %@
+Videoclipuri|Încă nu există un videoclip cu acest pește. Îl puteți adăuga pe al dvs.|Adăugați videoclipul dvs.|Acest videoclip nu a putut fi adăugat.|Ștergeți|Acesta rămâne pe dispozitivul dvs.
+Ce vedeți acum?|Plan|Pe țărm|Înot sau snorkeling|Barcă mică|Vânt: %lld Beaufort|Calm|Mici|Moderate|Mari|Apă limpede|Tunete sau nori negri de furtună
+Arată bine|Aveți grijă|Rămâneți pe uscat|Tunete în apropiere: ieșiți din apă și părăsiți țărmul deschis.|Vântul este puternic pentru acest plan.|Valurile sunt mari pentru acest plan.|În apă tulbure ceilalți nu vă văd.|Apa este de obicei rece luna aceasta. Purtați costum și stați puțin.|Este întuneric sau se întunecă.|Nimic din ce ați introdus nu se opune. Verificați și prognoza oficială.|Acestea sunt sfaturi generale. Nu înlocuiesc prognoza oficială, steagul de pe plajă sau salvamarul.
+Lună nouă|Semilună în creștere|Primul pătrar|Lună în creștere|Lună plină|Lună în descreștere|Ultimul pătrar|Semilună în descreștere
+Deschideți în Hărți Apple|Părăsiți Pelagos. Hărți Apple folosește internetul.|Sunați la 112
+Pești pe care i-am văzut|Pești diferiți: %lld|Pești salvați|Deschideți un pește și atingeți „L-am văzut”.|Ziua|Nu este indicat|Notă
+Fără conturi, reclame, analiză sau urmărire. Notele, peștii salvați și videoclipurile rămân pe dispozitivele dvs.|Aplicația nu se conectează niciodată la internet. Tot ce vedeți se află în ea. Doar linkurile pe care le atingeți deschid browserul, Hărți sau telefonul.|Nu vă cere locația. Alegeți zona singur(ă).|Fotografii, videoclipuri și date|Fotografiile și videoclipurile provin de la Wikimedia Commons, sub licența indicată lângă fiecare. Au fost redimensionate pentru această aplicație.
+În fiecare zi un pește nou și povestea lui.|Mare și anotimp|Temperatura obișnuită a apei, soarele, Luna și peștii lunii.|Alege zona marină a acestui widget.|Vă spune peștele de azi pentru zona dvs.

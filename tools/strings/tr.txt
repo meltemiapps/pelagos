@@ -1,0 +1,18 @@
+Balıklar|Yerler|Deniz durumu|Daha fazla
+Günün balığı|Bu ay en çok görülenler|Rehberler ve öneriler|Olağan deniz yüzeyi|Gün doğumu|Gün batımı|Daha büyük gelgitler|Daha küçük gelgitler|Bu aygıtta hesaplandı. Canlı ölçüm veya tahmin değildir.
+Tümü|Grup|Bölge|Yaşam alanı|Hikâyesi olan balıklar: %lld|Burada henüz bir şey yok|Kayıtlı tüm balıklar|Diğer balıkların adı ve durumu: %lld|Herhangi bir dilde ad
+Karagözgiller|Levrekler ve orfozlar|Okyanus avcıları|Küçük gümüş balıklar|Lapinalar ve papağan balıkları|Yassı balıklar|Morina ailesi|Yılan balıkları ve mürenler|Dikenli ve zehirli|İlginç şekiller|Vatozlar|Köpek balıkları|Somonlar ve alabalıklar|Nehirler ve göller
+Kayalık resif|Kum|Deniz çayırı|Açık deniz|Derin su|Nehir ağzı|Yosun ormanı|Nehir|Göl
+Ege ve Kıbrıs|Orta Akdeniz|Karadeniz|İber Atlantiği|Kuzeydoğu Atlantik|İskandinav denizleri ve fiyortlar|Baltık Denizi
+Zehirli dikenler|Isırabilir|Elektrik çarpması|Yenirse hasta edebilir|Yenmesi ölümcüldür|Bu denize yeni gelen
+Asgari endişe|Tehdide yakın|Hassas|Tehlikede|Kritik tehlikede|Doğada tükenmiş|Tükenmiş|Çok az veri
+Avladıkları|Onu avlayanlar|Benzer veya akraba|Nerede aranır
+Kaydedildi|Onu gördüm|Sokma ve zehirlenmede ilk yardım|Nasıl tanınır|Hikâye ve tarih|Öneri|Hikâyeler Yunanca ve İngilizce yazılmıştır.|Aile|Olağan derinlik|Yaklaşık en fazla boy|Kırmızı Liste durumu|En iyi aylar|Açık GBIF verilerine göre ne sıklıkta kaydedildiği.|Fotoğraf: %@
+Videolar|Bu balığın henüz videosu yok. Kendi videonuzu ekleyebilirsiniz.|Kendi videonuzu ekleyin|Bu video eklenemedi.|Sil|Bu, aygıtınızda kalır.
+Şu anda ne görüyorsunuz?|Plan|Kıyıda|Yüzme veya şnorkel|Küçük tekne|Rüzgâr: %lld Beaufort|Sakin|Küçük|Orta|Yüksek|Berrak su|Gök gürültüsü veya koyu fırtına bulutları
+İyi görünüyor|Dikkatli olun|Karada kalın|Yakında gök gürültüsü var: sudan çıkın ve açık kıyıdan uzaklaşın.|Rüzgâr bu plan için kuvvetli.|Dalgalar bu plan için yüksek.|Bulanık suda başkaları sizi göremez.|Su bu ay genellikle soğuktur. Dalgıç giysisi giyin ve kısa kalın.|Hava karanlık veya kararıyor.|Girdikleriniz arasında buna engel bir şey yok. Resmî tahmine de bakın.|Bunlar genel önerilerdir. Resmî tahminin, plajdaki bayrağın veya cankurtaranın yerini tutmaz.
+Yeni ay|Büyüyen hilal|İlk dördün|Büyüyen şişkin ay|Dolunay|Küçülen şişkin ay|Son dördün|Küçülen hilal
+Apple Haritalar’da aç|Pelagos’tan çıkıyorsunuz. Apple Haritalar internet kullanır.|112’yi ara
+Gördüğüm balıklar|Farklı balıklar: %lld|Kaydedilen balıklar|Bir balık açın ve “Onu gördüm” düğmesine dokunun.|Gün|Belirtilmedi|Not
+Hesap, reklam, analiz ve takip yok. Notlarınız, kaydettiğiniz balıklar ve videolar aygıtlarınızda kalır.|Uygulama internete hiç bağlanmaz. Gördüğünüz her şey içindedir. Yalnızca dokunduğunuz bağlantılar tarayıcıyı, Haritalar’ı veya telefonu açar.|Konumunuzu istemez. Bölgeyi siz seçersiniz.|Fotoğraflar, videolar ve veriler|Fotoğraflar ve videolar, her birinin yanında belirtilen lisansla Wikimedia Commons’tan alınmıştır. Bu uygulama için yeniden boyutlandırılmıştır.
+Her gün yeni bir balık ve hikâyesi.|Deniz ve mevsim|Olağan su sıcaklığı, güneş, Ay ve ayın balıkları.|Bu widget’ın deniz bölgesini seçer.|Bölgeniz için bugünün balığını söyler.

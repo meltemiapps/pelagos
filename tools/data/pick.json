@@ -1,0 +1,67 @@
+{
+ "amberjack": {
+  "video": "-"
+ },
+ "anchovy": {
+  "video": "-"
+ },
+ "angelshark": {
+  "photo": "Squatina squatina 466779464.jpg"
+ },
+ "basking": {
+  "photo": "Cetorhinus maximus atlantic.jpg"
+ },
+ "bluefin": {
+  "photo": "Atlantic Bluefin Tuna.jpg"
+ },
+ "bonito": {
+  "photo": "Sarda sarda Azores.jpg"
+ },
+ "cod": {
+  "photo": "Gadus morhua (Baltic Sea).jpg"
+ },
+ "electric": {
+  "photo": "Torpedo marmorata (20150825) 01.jpg"
+ },
+ "haddock": {
+  "photo": "Haddock, Boston Aquarium.JPG"
+ },
+ "halibut": {
+  "photo": "Hippoglossus hippoglossus PAQ.jpg"
+ },
+ "lamprey": {
+  "photo": "Petromyzon marinus 282284066 (cropped).jpg",
+  "video": "-"
+ },
+ "meagre": {
+  "photo": "Lisbon, Oceanarium, Argyrosomus regius.JPG"
+ },
+ "rainbow": {
+  "photo": "Doncella (Coris julis), Cabo de Palos, España, 2022-07-17, DD 69.jpg"
+ },
+ "salmon": {
+  "photo": "Atlantic Salmon Male (5198590554).jpg"
+ },
+ "sardine": {
+  "video": "-"
+ },
+ "seabass": {
+  "video": "-"
+ },
+ "stingray": {
+  "photo": "Dasyatis pastinaca in Israel 246716320.jpg"
+ },
+ "swordfish": {
+  "photo": "Xiphias gladius in the sea.jpg",
+  "video": "-"
+ },
+ "trout": {
+  "photo": "Brown Trout (Salmo trutta) (53678765394).jpg"
+ },
+ "weever": {
+  "photo": "Trachinus draco 08-2010 11 (cropped).jpg"
+ },
+ "wels": {
+  "video": "-"
+ }
+}

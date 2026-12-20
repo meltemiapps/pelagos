@@ -1,0 +1,18 @@
+Fisker|Steder|Havsjekk|Mer
+Dagens fisk|Mest sett denne måneden|Guider og råd|Vanlig havoverflate|Soloppgang|Solnedgang|Større tidevann|Mindre tidevann|Beregnet på denne enheten. Ikke en måling i sanntid og ikke et varsel.
+Alle|Gruppe|Område|Leveområde|Fisker med historier: %lld|Ingenting her ennå|Alle registrerte fisker|Navn og status for flere fisker: %lld|Navn på hvilket som helst språk
+Havbrasmer|Havabborer og groupere|Havets jegere|Små sølvfisker|Leppefisker og papegøyefisker|Flatfisker|Torskefamilien|Åler og murener|Piggete og giftige|Merkelige former|Skater|Haier|Laks og ørret|Elver og innsjøer
+Steinrev|Sandbunn|Sjøgress|Åpent hav|Dypt vann|Elvemunning|Tareskog|Elv|Innsjø
+Egeerhavet og Kypros|Sentrale Middelhavet|Svartehavet|Iberiske Atlanterhavet|Nordøst-Atlanteren|Nordiske hav og fjorder|Østersjøen
+Giftige pigger|Kan bite|Elektrisk støt|Kan gjøre deg syk hvis den spises|Dødelig å spise|Nykommer i dette havet
+Livskraftig|Nær truet|Sårbar|Sterkt truet|Kritisk truet|Utryddet i naturen|Utryddet|For lite data
+Den jakter på|Jaktes av|Lignende eller i slekt|Hvor du kan lete
+Lagret|Jeg så den|Førstehjelp ved stikk og gift|Slik kjenner du den igjen|Fortelling og historie|Råd|Historiene er skrevet på gresk og engelsk.|Familie|Vanlig dybde|Lengde opptil omtrent|Status på rødlisten|Beste måneder|Hvor ofte den registreres, fra åpne GBIF-data.|Bilde av %@
+Videoer|Ingen video av denne fisken ennå. Du kan legge til din egen.|Legg til egen video|Videoen kunne ikke legges til.|Slett|Dette blir på enheten din.
+Hva ser du nå?|Plan|Ved stranden|Svømme eller snorkle|Liten båt|Vind: %lld Beaufort|Rolig|Små|Moderate|Høye|Klart vann|Torden eller mørke uværsskyer
+Ser bra ut|Vær forsiktig|Bli på land|Torden i nærheten: forlat vannet og den åpne stranden.|Vinden er sterk for denne planen.|Bølgene er høye for denne planen.|I grumsete vann kan andre ikke se deg.|Vannet er vanligvis kaldt denne måneden. Bruk drakt og vær ute kort.|Det er mørkt eller i ferd med å bli det.|Ingenting du oppga taler imot. Sjekk også det offisielle varselet.|Dette er generelle råd. De erstatter ikke et offisielt varsel, flagget på stranden eller en badevakt.
+Nymåne|Voksende månesigd|Første kvarter|Voksende måne|Fullmåne|Minkende måne|Siste kvarter|Minkende månesigd
+Åpne i Apple Kart|Du forlater Pelagos. Apple Kart bruker internett.|Ring 112
+Fisker jeg har sett|Ulike fisker: %lld|Lagrede fisker|Åpne en fisk og trykk på «Jeg så den».|Dag|Ikke oppgitt|Notat
+Ingen kontoer, ingen reklame, ingen analyse og ingen sporing. Notater, lagrede fisker og videoer blir på enhetene dine.|Appen kobler seg aldri til internett. Alt du ser, ligger i den. Bare lenker du trykker på, åpner nettleseren, Kart eller telefonen.|Den spør ikke om posisjonen din. Du velger området selv.|Bilder, videoer og data|Bilder og videoer kommer fra Wikimedia Commons, under lisensen som står ved siden av hver av dem. De er endret i størrelse for denne appen.
+En ny fisk og historien dens hver dag.|Hav og sesong|Vanlig vanntemperatur, sol, måne og månedens fisker.|Velger havområdet for denne widgeten.|Forteller deg dagens fisk for området ditt.

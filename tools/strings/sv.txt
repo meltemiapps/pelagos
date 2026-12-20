@@ -1,0 +1,18 @@
+Fiskar|Platser|Havskoll|Mer
+Dagens fisk|Mest sedda den här månaden|Guider och råd|Vanlig havsyta|Soluppgång|Solnedgång|Större tidvatten|Mindre tidvatten|Beräknat på den här enheten. Ingen mätning i realtid och ingen prognos.
+Alla|Grupp|Område|Livsmiljö|Fiskar med berättelser: %lld|Inget här ännu|Alla registrerade fiskar|Namn och status för fler fiskar: %lld|Namn på valfritt språk
+Havsrudor|Havsabborrar och groupers|Oceanens jägare|Små silverfiskar|Läppfiskar och papegojfiskar|Plattfiskar|Torskfamiljen|Ålar och muränor|Taggiga och giftiga|Märkliga former|Rockor|Hajar|Lax och öring|Floder och sjöar
+Klipprev|Sandbotten|Sjögräs|Öppet hav|Djupt vatten|Flodmynning|Kelpskog|Flod|Sjö
+Egeiska havet och Cypern|Centrala Medelhavet|Svarta havet|Iberiska Atlanten|Nordostatlanten|Nordiska hav och fjordar|Östersjön
+Giftiga taggar|Kan bitas|Elektrisk stöt|Kan göra dig sjuk om den äts|Dödlig att äta|Nykomling i detta hav
+Livskraftig|Nära hotad|Sårbar|Starkt hotad|Akut hotad|Utdöd i naturen|Utdöd|För lite data
+Den jagar|Jagas av|Liknande eller släkt|Var man letar
+Sparad|Jag såg den|Första hjälpen vid stick och gift|Så känner du igen den|Berättelse och historia|Råd|Berättelserna är skrivna på grekiska och engelska.|Familj|Vanligt djup|Längd upp till cirka|Status på rödlistan|Bästa månaderna|Hur ofta den rapporteras, från öppna GBIF-data.|Foto av %@
+Videor|Ingen video av den här fisken ännu. Du kan lägga till en egen.|Lägg till egen video|Videon kunde inte läggas till.|Radera|Detta stannar på din enhet.
+Vad ser du nu?|Plan|Vid stranden|Simma eller snorkla|Liten båt|Vind: %lld Beaufort|Lugnt|Små|Måttliga|Höga|Klart vatten|Åska eller mörka ovädersmoln
+Ser bra ut|Var försiktig|Stanna i land|Åska i närheten: lämna vattnet och den öppna stranden.|Vinden är stark för den här planen.|Vågorna är höga för den här planen.|I grumligt vatten syns du inte för andra.|Vattnet är oftast kallt den här månaden. Använd dräkt och stanna kort tid.|Det är mörkt eller börjar skymma.|Inget du angav talar emot det. Kontrollera även den officiella prognosen.|Detta är allmänna råd. De ersätter inte en officiell prognos, strandens flagga eller en badvakt.
+Nymåne|Tilltagande skära|Första kvarteret|Tilltagande halvmåne|Fullmåne|Avtagande halvmåne|Sista kvarteret|Avtagande skära
+Öppna i Apple Kartor|Du lämnar Pelagos. Apple Kartor använder internet.|Ring 112
+Fiskar jag har sett|Olika fiskar: %lld|Sparade fiskar|Öppna en fisk och tryck på ”Jag såg den”.|Dag|Ej angivet|Anteckning
+Inga konton, ingen reklam, ingen analys och ingen spårning. Dina anteckningar, sparade fiskar och videor stannar på dina enheter.|Appen ansluter aldrig till internet. Allt du ser finns i den. Bara länkar du trycker på öppnar webbläsaren, Kartor eller telefonen.|Den frågar inte efter din plats. Du väljer själv område.|Foton, videor och data|Foton och videor kommer från Wikimedia Commons, under licensen som anges bredvid varje. De har fått ny storlek för appen.
+En ny fisk och dess berättelse varje dag.|Hav och säsong|Vanlig vattentemperatur, sol, måne och månadens fiskar.|Väljer havsområde för den här widgeten.|Berättar dagens fisk för ditt område.

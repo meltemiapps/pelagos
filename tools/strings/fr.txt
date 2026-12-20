@@ -1,0 +1,18 @@
+Poissons|Lieux|État de la mer|Plus
+Poisson du jour|Les plus observés ce mois-ci|Guides et conseils|Surface de la mer habituelle|Lever du soleil|Coucher du soleil|Marées plus fortes|Marées plus faibles|Calculé sur cet appareil. Ce n’est ni une mesure en direct ni une prévision.
+Tous|Groupe|Région|Habitat|Poissons avec récits : %lld|Rien ici pour l’instant|Tous les poissons recensés|Noms et statut d’autres poissons : %lld|Nom dans n’importe quelle langue
+Dorades et sars|Bars et mérous|Chasseurs du large|Petits poissons argentés|Labres et poissons-perroquets|Poissons plats|Famille de la morue|Anguilles et murènes|Épineux et venimeux|Formes étranges|Raies|Requins|Saumons et truites|Rivières et lacs
+Récif rocheux|Sable|Herbier marin|Pleine mer|Eaux profondes|Estuaire|Forêt de laminaires|Rivière|Lac
+Égée et Chypre|Méditerranée centrale|Mer Noire|Atlantique ibérique|Atlantique Nord-Est|Mers nordiques et fjords|Mer Baltique
+Épines venimeuses|Peut mordre|Décharge électrique|Peut rendre malade si on le mange|Mortel si on le mange|Nouveau venu dans cette mer
+Préoccupation mineure|Quasi menacé|Vulnérable|En danger|En danger critique|Éteint à l’état sauvage|Éteint|Données insuffisantes
+Il chasse|Chassé par|Semblables ou apparentés|Où le chercher
+Enregistré|Je l’ai vu|Premiers secours : piqûres et poison|Comment le reconnaître|Récit et histoire|Conseil|Les récits sont écrits en grec et en anglais.|Famille|Profondeur habituelle|Longueur jusqu’à environ|Statut sur la Liste rouge|Meilleurs mois|Fréquence des observations, d’après les données ouvertes du GBIF.|Photo : %@
+Vidéo|Pas encore de vidéo pour ce poisson. Vous pouvez ajouter la vôtre.|Ajouter votre vidéo|Cette vidéo n’a pas pu être ajoutée.|Supprimer|Ceci reste sur votre appareil.
+Que voyez-vous maintenant ?|Projet|Sur le rivage|Nage ou palmes-masque-tuba|Petit bateau|Vent : %lld Beaufort|Calmes|Petites|Modérées|Fortes|Eau claire|Tonnerre ou nuages d’orage sombres
+Conditions correctes|Prudence|Restez à terre|Orage proche : quittez l’eau et le rivage exposé.|Le vent est fort pour ce projet.|Les vagues sont hautes pour ce projet.|Dans une eau trouble, on ne vous voit pas.|L’eau est souvent froide ce mois-ci. Portez une combinaison et restez peu de temps.|Il fait nuit ou la nuit tombe.|Rien dans vos réponses ne s’y oppose. Consultez aussi la météo officielle.|Ces conseils sont généraux. Ils ne remplacent ni la météo officielle, ni le drapeau de la plage, ni les sauveteurs.
+Nouvelle lune|Premier croissant|Premier quartier|Gibbeuse croissante|Pleine lune|Gibbeuse décroissante|Dernier quartier|Dernier croissant
+Ouvrir dans Plans|Vous quittez Pelagos. Plans utilise Internet.|Appeler le 112
+Poissons que j’ai vus|Poissons différents : %lld|Poissons enregistrés|Ouvrez un poisson et touchez « Je l’ai vu ».|Jour|Non précisé|Remarque
+Ni compte, ni publicité, ni analyse, ni suivi. Vos notes, poissons enregistrés et vidéos restent sur vos appareils.|L’app ne se connecte jamais à Internet. Tout ce que vous voyez est à l’intérieur. Seuls les liens que vous touchez ouvrent le navigateur, Plans ou le téléphone.|Elle ne demande pas votre position. Vous choisissez vous-même la région.|Photos, vidéos et données|Les photos et vidéos viennent de Wikimedia Commons, sous la licence indiquée à côté de chacune. Leur taille a été adaptée à cette app.
+Un nouveau poisson et son histoire chaque jour.|Mer et saison|Température habituelle de l’eau, soleil, Lune et poissons du mois.|Choisit la région marine de ce widget.|Indique le poisson du jour de votre région.

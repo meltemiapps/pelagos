@@ -1,0 +1,18 @@
+Kalat|Paikat|Meren tila|Lisää
+Päivän kala|Tässä kuussa eniten havaitut|Oppaat ja neuvot|Meren pinta yleensä|Auringonnousu|Auringonlasku|Suuremmat vuorovedet|Pienemmät vuorovedet|Laskettu tällä laitteella. Ei reaaliaikainen mittaus eikä ennuste.
+Kaikki|Ryhmä|Alue|Elinympäristö|Kaloja, joilla on tarina: %lld|Täällä ei ole vielä mitään|Kaikki havaitut kalat|Muiden kalojen nimet ja tila: %lld|Nimi millä tahansa kielellä
+Hammasahvenet|Meribassit ja meriahvenet|Valtameren saalistajat|Pienet hopeakalat|Huulikalat ja papukaijakalat|Kampelakalat|Turskan suku|Ankeriaat ja mureenat|Piikikkäät ja myrkylliset|Oudot muodot|Rauskut|Hait|Lohet ja taimenet|Joet ja järvet
+Kallioriutta|Hiekka|Meriruoho|Avomeri|Syvä vesi|Jokisuu|Rakkolevämetsä|Joki|Järvi
+Egeanmeri ja Kypros|Keskinen Välimeri|Mustameri|Iberian Atlantti|Koillis-Atlantti|Pohjoiset meret ja vuonot|Itämeri
+Myrkkypiikkejä|Voi purra|Sähköisku|Voi sairastuttaa syötynä|Tappava syötynä|Tulokas tässä meressä
+Elinvoimainen|Silmälläpidettävä|Vaarantunut|Erittäin uhanalainen|Äärimmäisen uhanalainen|Luonnosta hävinnyt|Sukupuuttoon kuollut|Liian vähän tietoa
+Se saalistaa|Sitä saalistaa|Samankaltaisia tai sukua|Mistä etsiä
+Tallennettu|Näin sen|Ensiapu pistoihin ja myrkytyksiin|Näin tunnistat sen|Tarina ja historia|Neuvo|Tarinat on kirjoitettu kreikaksi ja englanniksi.|Heimo|Tavallinen syvyys|Pituus enintään noin|Tila punaisessa listassa|Parhaat kuukaudet|Kuinka usein se kirjataan, GBIF:n avoimesta aineistosta.|Kuva: %@
+Videot|Tästä kalasta ei ole vielä videota. Voit lisätä oman.|Lisää oma video|Videota ei voitu lisätä.|Poista|Tämä pysyy laitteellasi.
+Mitä näet nyt?|Suunnitelma|Rannalla|Uinti tai snorklaus|Pieni vene|Tuuli: %lld boforia|Tyyni|Pieniä|Kohtalaisia|Korkeita|Kirkas vesi|Ukkosta tai tummia ukkospilviä
+Näyttää hyvältä|Ole varovainen|Pysy maissa|Ukkosta lähellä: poistu vedestä ja avoimelta rannalta.|Tuuli on kova tähän suunnitelmaan.|Aallot ovat korkeita tähän suunnitelmaan.|Sameassa vedessä muut eivät näe sinua.|Vesi on tässä kuussa yleensä kylmää. Käytä pukua ja ole vedessä vain hetki.|On pimeää tai hämärtyy.|Mikään antamasi tieto ei puhu sitä vastaan. Tarkista myös virallinen ennuste.|Nämä ovat yleisiä neuvoja. Ne eivät korvaa virallista ennustetta, rannan lippua tai uimavalvojaa.
+Uusikuu|Kasvava sirppi|Ensimmäinen neljännes|Kasvava kuu|Täysikuu|Vähenevä kuu|Viimeinen neljännes|Vähenevä sirppi
+Avaa Applen Kartoissa|Poistut Pelagos-sovelluksesta. Applen Kartat käyttää internetiä.|Soita 112
+Näkemäni kalat|Eri kaloja: %lld|Tallennetut kalat|Avaa kala ja napauta ”Näin sen”.|Päivä|Ei annettu|Muistiinpano
+Ei tilejä, mainoksia, analytiikkaa eikä seurantaa. Muistiinpanosi, tallennetut kalat ja videot pysyvät laitteillasi.|Sovellus ei koskaan yhdistä internetiin. Kaikki näkemäsi on sen sisällä. Vain napauttamasi linkit avaavat selaimen, Kartat tai puhelimen.|Se ei kysy sijaintiasi. Valitset alueen itse.|Kuvat, videot ja tiedot|Kuvat ja videot ovat Wikimedia Commonsista kunkin vieressä mainitulla lisenssillä. Niiden kokoa on muutettu tätä sovellusta varten.
+Uusi kala ja sen tarina joka päivä.|Meri ja vuodenaika|Tavallinen veden lämpötila, aurinko, kuu ja kuukauden kalat.|Valitsee tämän widgetin merialueen.|Kertoo alueesi päivän kalan.

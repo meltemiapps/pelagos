@@ -1,0 +1,18 @@
+Ribe|Mjesta|Stanje mora|Više
+Riba dana|Najčešće viđene ovog mjeseca|Vodiči i savjeti|Uobičajena površina mora|Izlazak sunca|Zalazak sunca|Veće plime i oseke|Manje plime i oseke|Izračunato na ovom uređaju. Nije mjerenje uživo ni prognoza.
+Sve|Grupa|Područje|Stanište|Ribe s pričama: %lld|Ovdje još nema ničega|Sve zabilježene ribe|Imena i status ostalih riba: %lld|Ime na bilo kojem jeziku
+Sparidi|Brancini i kirnje|Lovci okeana|Male srebrne ribe|Usnače i papagajke|Plosnatice|Porodica bakalara|Jegulje i murine|Bodljikave i otrovne|Neobični oblici|Raže|Morski psi|Lososi i pastrmke|Rijeke i jezera
+Stjenoviti greben|Pijesak|Morska trava|Otvoreno more|Duboka voda|Ušće rijeke|Šuma algi|Rijeka|Jezero
+Egejsko more i Kipar|Centralni Mediteran|Crno more|Iberijski Atlantik|Sjeveroistočni Atlantik|Nordijska mora i fjordovi|Baltičko more
+Otrovne bodlje|Može ugristi|Električni udar|Može izazvati bolest ako se pojede|Smrtonosna ako se pojede|Pridošlica u ovom moru
+Najmanje zabrinjavajuća|Gotovo ugrožena|Ranjiva|Ugrožena|Kritično ugrožena|Izumrla u divljini|Izumrla|Premalo podataka
+Lovi|Love je|Slične ili srodne|Gdje tražiti
+Sačuvano|Vidio/la sam je|Prva pomoć kod uboda i trovanja|Kako je prepoznati|Priča i historija|Savjet|Priče su napisane na grčkom i engleskom.|Porodica|Uobičajena dubina|Dužina do otprilike|Status na Crvenoj listi|Najbolji mjeseci|Koliko se često bilježi, prema otvorenim podacima GBIF-a.|Fotografija: %@
+Videozapisi|Još nema videozapisa ove ribe. Možete dodati svoj.|Dodaj svoj videozapis|Taj videozapis nije bilo moguće dodati.|Izbriši|Ovo ostaje na vašem uređaju.
+Šta sada vidite?|Plan|Na obali|Plivanje ili ronjenje s disalicom|Mali čamac|Vjetar: %lld po Beaufortu|Mirno|Mali|Umjereni|Visoki|Bistra voda|Grmljavina ili tamni olujni oblaci
+Izgleda dobro|Oprez|Ostanite na kopnu|Grmljavina u blizini: izađite iz vode i napustite otvorenu obalu.|Vjetar je jak za ovaj plan.|Valovi su visoki za ovaj plan.|U mutnoj vodi drugi vas ne vide.|Voda je ovog mjeseca obično hladna. Nosite odijelo i ostanite kratko.|Mrak je ili se smrkava.|Ništa od unesenog ne govori protiv toga. Provjerite i zvaničnu prognozu.|Ovo su opći savjeti. Ne zamjenjuju zvaničnu prognozu, zastavu na plaži ni spasioca.
+Mlađak|Rastući srp|Prva četvrt|Rastući Mjesec|Puni Mjesec|Opadajući Mjesec|Posljednja četvrt|Opadajući srp
+Otvori u Apple Mapama|Napuštate Pelagos. Apple Mape koriste internet.|Pozovi 112
+Ribe koje sam vidio/la|Različite ribe: %lld|Sačuvane ribe|Otvorite ribu i dodirnite „Vidio/la sam je”.|Dan|Nije navedeno|Bilješka
+Bez računa, reklama, analitike i praćenja. Vaše bilješke, sačuvane ribe i videozapisi ostaju na vašim uređajima.|Aplikacija se nikad ne povezuje s internetom. Sve što vidite nalazi se u njoj. Samo linkovi koje dodirnete otvaraju preglednik, Mape ili telefon.|Ne traži vašu lokaciju. Područje birate sami.|Fotografije, videozapisi i podaci|Fotografije i videozapisi potiču s Wikimedia Commonsa, pod licencom navedenom uz svaki. Za ovu aplikaciju promijenjena im je veličina.
+Svaki dan nova riba i njena priča.|More i godišnje doba|Uobičajena temperatura vode, Sunce, Mjesec i ribe mjeseca.|Bira morsko područje ovog widgeta.|Govori vam današnju ribu za vaše područje.

@@ -1,0 +1,18 @@
+Ryby|Miejsca|Stan morza|Więcej
+Ryba dnia|Najczęściej widziane w tym miesiącu|Poradniki i rady|Zwykła powierzchnia morza|Wschód słońca|Zachód słońca|Większe pływy|Mniejsze pływy|Obliczono na tym urządzeniu. To nie jest pomiar na żywo ani prognoza.
+Wszystkie|Grupa|Obszar|Siedlisko|Ryby z opowieściami: %lld|Jeszcze nic tu nie ma|Wszystkie odnotowane ryby|Nazwy i status innych ryb: %lld|Nazwa w dowolnym języku
+Prażmowate|Labraksy i graniki|Łowcy oceanu|Małe srebrne ryby|Wargacze i papugoryby|Płastugi|Rodzina dorszowatych|Węgorze i mureny|Kolczaste i jadowite|Dziwne kształty|Płaszczki|Rekiny|Łososie i pstrągi|Rzeki i jeziora
+Rafa skalna|Piasek|Trawa morska|Otwarte morze|Głęboka woda|Ujście rzeki|Las wodorostów|Rzeka|Jezioro
+Morze Egejskie i Cypr|Środkowe Morze Śródziemne|Morze Czarne|Atlantyk Iberyjski|Północno-wschodni Atlantyk|Morza nordyckie i fiordy|Morze Bałtyckie
+Jadowite kolce|Może ugryźć|Porażenie prądem|Może zaszkodzić po zjedzeniu|Śmiertelna po zjedzeniu|Przybysz w tym morzu
+Najmniejszej troski|Bliski zagrożenia|Narażony|Zagrożony|Krytycznie zagrożony|Wymarły na wolności|Wymarły|Za mało danych
+Poluje na|Polują na nią|Podobne lub spokrewnione|Gdzie szukać
+Zapisano|Widziałem(-am)|Pierwsza pomoc przy ukłuciach i zatruciach|Jak ją rozpoznać|Opowieść i historia|Rada|Opowieści są napisane po grecku i angielsku.|Rodzina|Zwykła głębokość|Długość do około|Status na Czerwonej liście|Najlepsze miesiące|Jak często jest notowana, według otwartych danych GBIF.|Zdjęcie: %@
+Wideo|Nie ma jeszcze filmu z tą rybą. Możesz dodać własny.|Dodaj własny film|Nie udało się dodać tego filmu.|Usuń|To pozostaje na Twoim urządzeniu.
+Co teraz widzisz?|Plan|Na brzegu|Pływanie lub snorkeling|Mała łódź|Wiatr: %lld w skali Beauforta|Spokojnie|Małe|Umiarkowane|Wysokie|Przejrzysta woda|Grzmoty lub ciemne chmury burzowe
+Wygląda dobrze|Uważaj|Zostań na lądzie|Burza w pobliżu: wyjdź z wody i opuść otwarty brzeg.|Wiatr jest silny jak na ten plan.|Fale są wysokie jak na ten plan.|W mętnej wodzie inni Cię nie widzą.|W tym miesiącu woda jest zwykle zimna. Załóż piankę i nie zostawaj długo.|Jest ciemno lub się ściemnia.|Nic z podanych danych temu nie przeczy. Sprawdź też oficjalną prognozę.|To ogólne rady. Nie zastępują oficjalnej prognozy, flagi na plaży ani ratownika.
+Nów|Przybywający sierp|Pierwsza kwadra|Przybywający garb|Pełnia|Ubywający garb|Ostatnia kwadra|Ubywający sierp
+Otwórz w Mapach Apple|Opuszczasz Pelagos. Mapy Apple korzystają z internetu.|Zadzwoń pod 112
+Ryby, które widziałem(-am)|Różne ryby: %lld|Zapisane ryby|Otwórz rybę i stuknij „Widziałem(-am)”.|Dzień|Nie podano|Notatka
+Bez kont, reklam, analityki i śledzenia. Notatki, zapisane ryby i filmy pozostają na Twoich urządzeniach.|Aplikacja nigdy nie łączy się z internetem. Wszystko, co widzisz, jest w niej. Tylko stuknięte linki otwierają przeglądarkę, Mapy lub telefon.|Nie pyta o Twoje położenie. Obszar wybierasz samodzielnie.|Zdjęcia, filmy i dane|Zdjęcia i filmy pochodzą z Wikimedia Commons, na licencji podanej obok każdego z nich. Zmieniono ich rozmiar na potrzeby aplikacji.
+Codziennie nowa ryba i jej historia.|Morze i pora roku|Zwykła temperatura wody, słońce, Księżyc i ryby miesiąca.|Wybiera obszar morski tego widżetu.|Podaje dzisiejszą rybę dla Twojego obszaru.

@@ -1,0 +1,72 @@
+watch | eye.fill
+How to see more fish
+Go early, when the wind is low and the light is soft. Start in shallow water beside rocks, where sand, seagrass and stone meet. Edges hold the most life.
+Float still and breathe slowly. Fish read movement, so a quiet visitor sees far more than a busy one. Look under ledges without reaching in.
+Come back to the same spot in different months. Seasons change the cast more than distance does.
+Πώς να δείτε περισσότερα ψάρια
+Πηγαίνετε νωρίς, με λίγο αέρα και απαλό φως. Ξεκινήστε στα ρηχά δίπλα σε βράχια, εκεί που συναντιούνται άμμος, ποσειδωνία και πέτρα. Στα όρια υπάρχει η περισσότερη ζωή.
+Επιπλεύστε ακίνητοι και αναπνέετε αργά. Τα ψάρια διαβάζουν την κίνηση, γι’ αυτό ο ήσυχος επισκέπτης βλέπει πολύ περισσότερα από τον βιαστικό. Κοιτάξτε κάτω από τα βράχια χωρίς να βάζετε το χέρι.
+Γυρίστε στο ίδιο σημείο σε διαφορετικούς μήνες. Οι εποχές αλλάζουν τα ψάρια περισσότερο από την απόσταση.
+conditions | wind
+Reading the sea
+Check an official forecast the evening before and again in the morning. Look at wind, gusts, waves and storms, and at the tide on ocean coasts. Then look at the sea itself for ten minutes before you go in.
+Wind from the land makes the water look flat near the beach, but it can push swimmers and small boards out. Foam lines that run out to sea can mark a rip current. If one takes you, float, then swim along the shore, not against it.
+In summer the Aegean meltemi often grows through the day and drops in the evening. Plan to be back before noon.
+Διαβάζοντας τη θάλασσα
+Δείτε μια επίσημη πρόγνωση το προηγούμενο βράδυ και ξανά το πρωί. Κοιτάξτε άνεμο, ριπές, κύμα και καταιγίδες, και στις ακτές του ωκεανού την παλίρροια. Μετά παρατηρήστε την ίδια τη θάλασσα δέκα λεπτά πριν μπείτε.
+Ο άνεμος από τη στεριά κάνει το νερό να φαίνεται ήρεμο κοντά στην παραλία, αλλά μπορεί να σπρώξει κολυμβητές και σανίδες στα ανοιχτά. Γραμμές αφρού που φεύγουν προς τα έξω ίσως δείχνουν ρεύμα. Αν σας παρασύρει, επιπλεύστε και μετά κολυμπήστε παράλληλα με την ακτή, όχι αντίθετα.
+Το καλοκαίρι το μελτέμι συχνά δυναμώνει μέσα στη μέρα και πέφτει το βράδυ. Υπολογίστε να έχετε γυρίσει πριν από το μεσημέρι.
+safety | lifepreserver.fill
+Safe in the water
+Never swim, snorkel or dive alone. Tell someone on land where you are going and when you will be back. Use a bright surface buoy where boats pass.
+Do not over-breathe before holding your breath. It can make you faint without warning. Dive with tanks only within your training.
+Cold water takes your strength quickly. Below 15 °C wear a proper suit, go in slowly and keep it short. The European emergency number is 112.
+Ασφαλείς στο νερό
+Μην κολυμπάτε και μην καταδύεστε ποτέ μόνοι. Πείτε σε κάποιον στη στεριά πού πάτε και πότε θα γυρίσετε. Χρησιμοποιήστε φωτεινή σημαδούρα όπου περνούν σκάφη.
+Μην παίρνετε πολλές γρήγορες ανάσες πριν κρατήσετε την αναπνοή σας. Μπορεί να λιποθυμήσετε χωρίς προειδοποίηση. Με φιάλες καταδυθείτε μόνο μέσα στα όρια της εκπαίδευσής σας.
+Το κρύο νερό παίρνει γρήγορα τις δυνάμεις. Κάτω από 15 °C φοράτε σωστή στολή, μπείτε αργά και μείνετε λίγο. Ο ευρωπαϊκός αριθμός έκτακτης ανάγκης είναι το 112.
+stings | cross.case.fill
+Stings and poison
+Weevers, scorpionfish, lionfish and stingrays have venom that heat weakens. Get out of the water, then put the part in water as hot as you can safely bear, about 45 °C at most, for 30 to 90 minutes. Test it first with skin that does not hurt.
+See a doctor for deep wounds, stingray wounds, strong swelling, or if pieces stay inside. Call 112 for trouble breathing, chest pain, fainting or a swollen face.
+Never eat pufferfish. If someone did, call 112 at once, even if they feel well. This page is general information and does not replace medical care.
+Τσιμπήματα και δηλητήρια
+Δράκαινες, σκορπίνες, λεοντόψαρα και τρυγόνες έχουν δηλητήριο που το εξασθενεί η ζέστη. Βγείτε από το νερό και βάλτε το σημείο σε νερό όσο ζεστό αντέχετε με ασφάλεια, το πολύ περίπου 45 °C, για 30 έως 90 λεπτά. Δοκιμάστε το πρώτα με δέρμα που δεν πονά.
+Πηγαίνετε σε γιατρό για βαθιές πληγές, πληγές από τρυγόνα, έντονο πρήξιμο ή αν έμειναν κομμάτια μέσα. Καλέστε το 112 για δυσκολία στην αναπνοή, πόνο στο στήθος, λιποθυμία ή πρησμένο πρόσωπο.
+Μην τρώτε ποτέ λαγοκέφαλο. Αν κάποιος έφαγε, καλέστε αμέσως το 112, ακόμη κι αν νιώθει καλά. Αυτή η σελίδα δίνει γενικές πληροφορίες και δεν αντικαθιστά την ιατρική φροντίδα.
+fishing | scalemass.fill
+Fishing with care
+Rules change by country, and often by bay and month. Before you fish, check licences, minimum sizes, closed seasons and protected zones with the local authority. This app does not list them, because an old rule is worse than none.
+Keep only what you will eat. Release small fish and the very large ones, which lay the most eggs. Use barbless hooks, wet your hands and keep the fish in the water.
+Take every piece of line home. A lost net or line goes on catching for years.
+Ψάρεμα με φροντίδα
+Οι κανόνες αλλάζουν ανά χώρα και συχνά ανά κόλπο και μήνα. Πριν ψαρέψετε, ρωτήστε την τοπική αρχή για άδειες, ελάχιστα μεγέθη, απαγορεύσεις και προστατευμένες ζώνες. Η εφαρμογή δεν τα αναγράφει, γιατί ένας παλιός κανόνας είναι χειρότερος από κανέναν.
+Κρατήστε μόνο όσα θα φάτε. Ελευθερώστε τα μικρά και τα πολύ μεγάλα, που γεννούν τα περισσότερα αυγά. Χρησιμοποιήστε αγκίστρια χωρίς αντιγάντζο, βρέξτε τα χέρια και κρατήστε το ψάρι μέσα στο νερό.
+Πάρτε σπίτι κάθε κομμάτι πετονιάς. Ένα χαμένο δίχτυ ή μια πετονιά συνεχίζει να πιάνει ζώα για χρόνια.
+photo | camera.fill
+Photos that respect the fish
+Use natural light and stay shallow, because water takes away red within a few metres. Get close, aim slightly upwards and focus on the eye.
+Never chase, touch, feed or corner an animal for a picture. If it changes what it was doing, you are too close. Skip the flash with seahorses.
+Videos you add in Pelagos stay on your device. If you share them elsewhere, leave out the exact place of rare animals.
+Φωτογραφίες με σεβασμό
+Χρησιμοποιήστε φυσικό φως και μείνετε στα ρηχά, γιατί το νερό αφαιρεί το κόκκινο μέσα σε λίγα μέτρα. Πλησιάστε, στοχεύστε ελαφρά προς τα πάνω και εστιάστε στο μάτι.
+Μην κυνηγάτε, μην αγγίζετε, μην ταΐζετε και μη στριμώχνετε ένα ζώο για μια φωτογραφία. Αν αλλάξει αυτό που έκανε, είστε πολύ κοντά. Μη χρησιμοποιείτε φλας στους ιππόκαμπους.
+Τα βίντεο που προσθέτετε στο Pelagos μένουν στη συσκευή σας. Αν τα μοιραστείτε αλλού, μη γράψετε το ακριβές σημείο σπάνιων ζώων.
+changing | thermometer.sun.fill
+A changing sea
+The eastern Mediterranean is warming fast, and hundreds of species have entered through the Suez Canal. Some, like the lionfish and the silver-cheeked toadfish, have changed what people catch in Greece and Cyprus.
+Northern seas are changing too. Cod move towards colder water, while anchovy and sardine appear further north than before.
+Your dated notes help. Write down what you see, and report unusual fish to a national survey or a citizen science project.
+Μια θάλασσα που αλλάζει
+Η ανατολική Μεσόγειος ζεσταίνεται γρήγορα και εκατοντάδες είδη μπήκαν από τη διώρυγα του Σουέζ. Κάποια, όπως το λεοντόψαρο και ο λαγοκέφαλος, άλλαξαν αυτά που πιάνουν οι ψαράδες σε Ελλάδα και Κύπρο.
+Αλλάζουν και οι βόρειες θάλασσες. Ο μπακαλιάρος πάει προς πιο κρύα νερά, ενώ γαύρος και σαρδέλα εμφανίζονται βορειότερα από πριν.
+Οι σημειώσεις σας με ημερομηνία βοηθούν. Γράψτε τι βλέπετε και αναφέρετε ασυνήθιστα ψάρια σε εθνικό πρόγραμμα ή σε δράση επιστήμης των πολιτών.
+numbers | chart.bar.fill
+Where the numbers come from
+The season bars show how often people recorded a fish in each month, compared with all fish records of that month, since 1990. They come from open GBIF records. Few people dive in winter, so a low bar does not prove that the fish is away.
+Sea temperatures are typical values for a whole region, not today’s measurement. Sunrise, sunset and the Moon are worked out on your device.
+Depth and length are usual ranges, rounded. Names and Red List status come from Wikidata, and some may be out of date.
+Από πού έρχονται οι αριθμοί
+Οι μπάρες της εποχής δείχνουν πόσο συχνά καταγράφηκε ένα ψάρι κάθε μήνα, σε σύγκριση με όλες τις καταγραφές ψαριών του ίδιου μήνα, από το 1990. Προέρχονται από ανοιχτές καταγραφές του GBIF. Τον χειμώνα λίγοι καταδύονται, άρα μια χαμηλή μπάρα δεν αποδεικνύει ότι το ψάρι λείπει.
+Οι θερμοκρασίες της θάλασσας είναι τυπικές τιμές για ολόκληρη περιοχή, όχι σημερινή μέτρηση. Ανατολή, δύση και Σελήνη υπολογίζονται στη συσκευή σας.
+Βάθος και μήκος είναι συνηθισμένα όρια, στρογγυλεμένα. Τα ονόματα και η κατάσταση στην Κόκκινη Λίστα προέρχονται από τα Wikidata και κάποια μπορεί να είναι παλιά.

@@ -1,0 +1,18 @@
+Ribe|Kraji|Stanje morja|Več
+Riba dneva|Ta mesec najpogosteje opažene|Vodniki in nasveti|Običajna gladina morja|Sončni vzhod|Sončni zahod|Večje plimovanje|Manjše plimovanje|Izračunano v tej napravi. Ni meritev v živo in ni napoved.
+Vse|Skupina|Območje|Življenjsko okolje|Ribe z zgodbami: %lld|Tu še ni ničesar|Vse zabeležene ribe|Imena in stanje drugih rib: %lld|Ime v katerem koli jeziku
+Šparidi|Brancini in kirnje|Lovci oceana|Majhne srebrne ribe|Ustnače in papigovke|Bokoplavutarice|Družina trsk|Jegulje in murene|Bodičaste in strupene|Nenavadne oblike|Skati|Morski psi|Lososi in postrvi|Reke in jezera
+Skalnat greben|Pesek|Morska trava|Odprto morje|Globoka voda|Rečno ustje|Gozd alg|Reka|Jezero
+Egejsko morje in Ciper|Osrednje Sredozemlje|Črno morje|Iberski Atlantik|Severovzhodni Atlantik|Nordijska morja in fjordi|Baltsko morje
+Strupene bodice|Lahko ugrizne|Električni udar|Če jo zaužijete, lahko zbolite|Smrtonosna, če jo zaužijete|Prišlek v tem morju
+Najmanj ogrožena|Skoraj ogrožena|Ranljiva|Prizadeta|Kritično ogrožena|Izumrla v naravi|Izumrla|Premalo podatkov
+Lovi|Lovijo jo|Podobne ali sorodne|Kje iskati
+Shranjeno|Videl(a) sem jo|Prva pomoč pri vbodih in zastrupitvi|Kako jo prepoznati|Zgodba in zgodovina|Nasvet|Zgodbe so napisane v grščini in angleščini.|Družina|Običajna globina|Dolžina do približno|Stanje na Rdečem seznamu|Najboljši meseci|Kako pogosto jo ljudje zabeležijo, po odprtih podatkih GBIF.|Fotografija: %@
+Videi|Za to ribo še ni videa. Dodate lahko svojega.|Dodaj svoj video|Tega videa ni bilo mogoče dodati.|Izbriši|To ostane v vaši napravi.
+Kaj vidite zdaj?|Načrt|Na obali|Plavanje ali snorkljanje|Majhen čoln|Veter: %lld po Beaufortu|Mirno|Majhni|Zmerni|Visoki|Bistra voda|Grmenje ali temni nevihtni oblaki
+Videti je dobro|Previdno|Ostanite na kopnem|Nevihta v bližini: zapustite vodo in odprto obalo.|Veter je za ta načrt močan.|Valovi so za ta načrt visoki.|V kalni vodi vas drugi ne vidijo.|Voda je ta mesec običajno mrzla. Nosite obleko in ostanite kratek čas.|Temno je ali se temni.|Nič od vnesenega ne govori proti temu. Preverite tudi uradno napoved.|To so splošni nasveti. Ne nadomeščajo uradne napovedi, zastave na plaži ali reševalca iz vode.
+Mlaj|Rastoči srp|Prvi krajec|Rastoča luna|Polna luna|Pojemajoča luna|Zadnji krajec|Pojemajoči srp
+Odpri v Apple Zemljevidih|Zapuščate Pelagos. Apple Zemljevidi uporabljajo internet.|Pokliči 112
+Ribe, ki sem jih videl(a)|Različne ribe: %lld|Shranjene ribe|Odprite ribo in tapnite »Videl(a) sem jo«.|Dan|Ni podano|Opomba
+Brez računov, oglasov, analitike in sledenja. Vaši zapiski, shranjene ribe in videi ostanejo v vaših napravah.|Aplikacija se nikoli ne poveže z internetom. Vse, kar vidite, je v njej. Le povezave, ki jih tapnete, odprejo brskalnik, Zemljevide ali telefon.|Ne vpraša za vašo lokacijo. Območje izberete sami.|Fotografije, videi in podatki|Fotografije in videi so z Wikimedia Commons pod licenco, navedeno ob vsakem. Za to aplikacijo je bila spremenjena njihova velikost.
+Vsak dan nova riba in njena zgodba.|Morje in letni čas|Običajna temperatura vode, sonce, Luna in ribe meseca.|Izbere morsko območje tega gradnika.|Pove današnjo ribo za vaše območje.

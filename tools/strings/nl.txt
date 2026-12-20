@@ -1,0 +1,18 @@
+Vissen|Plaatsen|Zeecheck|Meer
+Vis van de dag|Deze maand het meest gezien|Gidsen en advies|Gebruikelijk zeeoppervlak|Zonsopkomst|Zonsondergang|Grotere getijden|Kleinere getijden|Berekend op dit apparaat. Geen actuele meting en geen verwachting.
+Alle|Groep|Regio|Leefgebied|Vissen met verhalen: %lld|Hier is nog niets|Alle waargenomen vissen|Namen en status van meer vissen: %lld|Naam in elke taal
+Zeebrasems|Baarzen en tandbaarzen|Jagers van de oceaan|Kleine zilveren vissen|Lipvissen en papegaaivissen|Platvissen|Kabeljauwfamilie|Palingen en murenen|Stekelig en giftig|Vreemde vormen|Roggen|Haaien|Zalm en forel|Rivieren en meren
+Rotsrif|Zand|Zeegras|Open zee|Diep water|Riviermonding|Kelpwoud|Rivier|Meer
+Egeïsche Zee en Cyprus|Centrale Middellandse Zee|Zwarte Zee|Iberische Atlantische kust|Noordoost-Atlantische Oceaan|Noordse zeeën en fjorden|Oostzee
+Giftige stekels|Kan bijten|Elektrische schok|Kan ziek maken bij het eten|Dodelijk om te eten|Nieuwkomer in deze zee
+Niet bedreigd|Gevoelig|Kwetsbaar|Bedreigd|Ernstig bedreigd|Uitgestorven in het wild|Uitgestorven|Te weinig gegevens
+Jaagt op|Gejaagd door|Lijkt erop of verwant|Waar te zoeken
+Bewaard|Gezien|Eerste hulp bij steken en gif|Hoe herken je hem|Verhaal en geschiedenis|Advies|De verhalen zijn geschreven in het Grieks en Engels.|Familie|Gebruikelijke diepte|Lengte tot ongeveer|Status op de Rode Lijst|Beste maanden|Hoe vaak mensen hem melden, uit open GBIF-gegevens.|Foto van %@
+Video’s|Nog geen video van deze vis. Je kunt er zelf een toevoegen.|Eigen video toevoegen|Deze video kon niet worden toegevoegd.|Verwijderen|Dit blijft op je apparaat.
+Wat zie je nu?|Plan|Aan de kust|Zwemmen of snorkelen|Kleine boot|Wind: %lld Beaufort|Kalm|Klein|Matig|Hoog|Helder water|Onweer of donkere buien
+Ziet er goed uit|Pas op|Blijf aan land|Onweer dichtbij: verlaat het water en de open kust.|De wind is sterk voor dit plan.|De golven zijn hoog voor dit plan.|In troebel water zien anderen je niet.|Het water is deze maand meestal koud. Draag een pak en houd het kort.|Het is donker of het wordt donker.|Niets van wat je invulde spreekt ertegen. Bekijk ook de officiële verwachting.|Dit is algemeen advies. Het vervangt geen officiële verwachting, strandvlag of strandwacht.
+Nieuwe maan|Wassende sikkel|Eerste kwartier|Wassende maan|Volle maan|Afnemende maan|Laatste kwartier|Afnemende sikkel
+Open in Apple Kaarten|Je verlaat Pelagos. Apple Kaarten gebruikt internet.|Bel 112
+Vissen die ik heb gezien|Verschillende vissen: %lld|Bewaarde vissen|Open een vis en tik op ‘Gezien’.|Dag|Niet opgegeven|Notitie
+Geen accounts, geen reclame, geen analyse en geen tracking. Je notities, bewaarde vissen en video’s blijven op je apparaten.|De app maakt nooit verbinding met internet. Alles wat je ziet zit erin. Alleen links die je aantikt openen je browser, Kaarten of de telefoon.|De app vraagt niet naar je locatie. Je kiest zelf de regio.|Foto’s, video’s en gegevens|Foto’s en video’s komen van Wikimedia Commons, onder de licentie die ernaast staat. Het formaat is aangepast voor deze app.
+Elke dag een nieuwe vis met zijn verhaal.|Zee en seizoen|Gebruikelijke watertemperatuur, zon, maan en de vissen van deze maand.|Kiest de zeeregio van deze widget.|Vertelt je de vis van vandaag voor jouw regio.

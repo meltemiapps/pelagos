@@ -1,0 +1,18 @@
+Fische|Orte|Seecheck|Mehr
+Fisch des Tages|In diesem Monat am häufigsten gesehen|Ratgeber und Tipps|Übliche Meeresoberfläche|Sonnenaufgang|Sonnenuntergang|Stärkere Gezeiten|Schwächere Gezeiten|Auf diesem Gerät berechnet. Keine aktuelle Messung und keine Vorhersage.
+Alle|Gruppe|Region|Lebensraum|Fische mit Geschichten: %lld|Hier ist noch nichts|Alle erfassten Fische|Namen und Status weiterer Fische: %lld|Name in beliebiger Sprache
+Meerbrassen|Barsche und Zackenbarsche|Jäger der Hochsee|Kleine Silberfische|Lippfische und Papageifische|Plattfische|Dorschfamilie|Aale und Muränen|Stachelig und giftig|Seltsame Formen|Rochen|Haie|Lachse und Forellen|Flüsse und Seen
+Felsriff|Sand|Seegras|Offenes Meer|Tiefes Wasser|Flussmündung|Tangwald|Fluss|See
+Ägäis und Zypern|Zentrales Mittelmeer|Schwarzes Meer|Iberischer Atlantik|Nordostatlantik|Nordische Meere und Fjorde|Ostsee
+Giftige Stacheln|Kann beißen|Elektrischer Schlag|Kann beim Verzehr krank machen|Verzehr ist tödlich|Neu in diesem Meer
+Nicht gefährdet|Potenziell gefährdet|Gefährdet|Stark gefährdet|Vom Aussterben bedroht|In der Natur ausgestorben|Ausgestorben|Zu wenige Daten
+Er jagt|Gejagt von|Ähnlich oder verwandt|Wo man ihn findet
+Gemerkt|Gesehen|Erste Hilfe bei Stichen und Gift|Woran man ihn erkennt|Legenden und Geschichte|Rat|Die Geschichten gibt es auf Griechisch und Englisch.|Familie|Übliche Tiefe|Länge bis etwa|Status der Roten Liste|Beste Monate|Wie oft er gemeldet wird, aus offenen GBIF-Daten.|Foto: %@
+Videos|Zu diesem Fisch gibt es noch kein Video. Sie können ein eigenes hinzufügen.|Eigenes Video hinzufügen|Dieses Video konnte nicht hinzugefügt werden.|Löschen|Das bleibt auf Ihrem Gerät.
+Was sehen Sie gerade?|Vorhaben|An der Küste|Schwimmen oder Schnorcheln|Kleines Boot|Wind: %lld Beaufort|Ruhig|Klein|Mäßig|Hoch|Klares Wasser|Donner oder dunkle Gewitterwolken
+Sieht gut aus|Vorsicht|Bleiben Sie an Land|Gewitter in der Nähe: Verlassen Sie das Wasser und die offene Küste.|Der Wind ist für dieses Vorhaben stark.|Die Wellen sind für dieses Vorhaben hoch.|In trübem Wasser sieht man Sie nicht.|Das Wasser ist in diesem Monat meist kalt. Tragen Sie einen Anzug und bleiben Sie nur kurz.|Es ist dunkel oder wird dunkel.|Nichts in Ihren Angaben spricht dagegen. Prüfen Sie auch die amtliche Vorhersage.|Das sind allgemeine Hinweise. Sie ersetzen weder die amtliche Vorhersage noch die Strandflagge oder die Rettungsschwimmer.
+Neumond|Zunehmende Sichel|Erstes Viertel|Zunehmender Dreiviertelmond|Vollmond|Abnehmender Dreiviertelmond|Letztes Viertel|Abnehmende Sichel
+In Apple Karten öffnen|Sie verlassen Pelagos. Apple Karten nutzt das Internet.|112 anrufen
+Fische, die ich gesehen habe|Verschiedene Fische: %lld|Gemerkte Fische|Öffnen Sie einen Fisch und tippen Sie auf „Gesehen“.|Tag|Nicht angegeben|Notiz
+Keine Konten, keine Werbung, keine Analyse und kein Tracking. Ihre Notizen, gemerkten Fische und Videos bleiben auf Ihren Geräten.|Die App verbindet sich nie mit dem Internet. Alles, was Sie sehen, ist in ihr enthalten. Nur Links, die Sie antippen, öffnen Browser, Karten oder Telefon.|Sie fragt nicht nach Ihrem Standort. Sie wählen die Region selbst.|Fotos, Videos und Daten|Fotos und Videos stammen von Wikimedia Commons, unter der jeweils daneben genannten Lizenz. Ihre Größe wurde für diese App angepasst.
+Jeden Tag ein neuer Fisch und seine Geschichte.|Meer und Jahreszeit|Übliche Wassertemperatur, Sonne, Mond und die Fische des Monats.|Wählt die Meeresregion dieses Widgets.|Nennt den heutigen Fisch für Ihre Region.

@@ -1,0 +1,18 @@
+Halak|Helyek|Tengerállapot|Továbbiak
+A nap hala|Ebben a hónapban a leggyakoribbak|Útmutatók és tanácsok|Szokásos tengerfelszín|Napkelte|Napnyugta|Nagyobb árapály|Kisebb árapály|Ezen az eszközön számítva. Nem élő mérés és nem előrejelzés.
+Összes|Csoport|Térség|Élőhely|Történettel rendelkező halak: %lld|Itt még nincs semmi|Minden feljegyzett hal|További halak neve és állapota: %lld|Név bármely nyelven
+Tengeri durbincsok|Tengeri sügérek és fűrészes sügérek|Az óceán vadászai|Kis ezüstös halak|Ajakoshalak és papagájhalak|Lepényhalak|Tőkehalfélék|Angolnák és murénák|Tüskések és mérgesek|Furcsa formák|Ráják|Cápák|Lazacok és pisztrángok|Folyók és tavak
+Sziklazátony|Homok|Tengerifű|Nyílt tenger|Mélyvíz|Folyótorkolat|Moszaterdő|Folyó|Tó
+Égei-tenger és Ciprus|Közép-Földközi-tenger|Fekete-tenger|Ibériai Atlanti-óceán|Északkelet-Atlanti-óceán|Északi tengerek és fjordok|Balti-tenger
+Mérges tüskék|Haraphat|Áramütés|Elfogyasztva megbetegíthet|Elfogyasztva halálos|Új jövevény ebben a tengerben
+Nem veszélyeztetett|Mérsékelten veszélyeztetett|Sebezhető|Veszélyeztetett|Súlyosan veszélyeztetett|A vadonban kihalt|Kihalt|Túl kevés adat
+Erre vadászik|Erre vadásznak rá|Hasonló vagy rokon|Hol érdemes keresni
+Mentve|Láttam|Elsősegély szúrás és mérgezés esetén|Miről ismerhető fel|Mese és történelem|Tanács|A történetek görögül és angolul olvashatók.|Család|Szokásos mélység|Hossza legfeljebb kb.|Vörös listás besorolás|Legjobb hónapok|Milyen gyakran jegyzik fel, a GBIF nyílt adatai alapján.|Fotó: %@
+Videók|Erről a halról még nincs videó. Hozzáadhatja a sajátját.|Saját videó hozzáadása|Ezt a videót nem sikerült hozzáadni.|Törlés|Ez az eszközén marad.
+Mit lát most?|Terv|A parton|Úszás vagy sznorkelezés|Kis csónak|Szél: %lld Beaufort|Nyugodt|Kicsi|Mérsékelt|Magas|Tiszta víz|Mennydörgés vagy sötét viharfelhők
+Jónak tűnik|Legyen óvatos|Maradjon a parton|Vihar a közelben: hagyja el a vizet és a nyílt partot.|A szél erős ehhez a tervhez.|A hullámok magasak ehhez a tervhez.|Zavaros vízben mások nem látják Önt.|A víz ebben a hónapban általában hideg. Viseljen búvárruhát, és csak rövid ideig maradjon.|Sötét van vagy sötétedik.|A megadottak közül semmi sem szól ellene. Nézze meg a hivatalos előrejelzést is.|Ezek általános tanácsok. Nem helyettesítik a hivatalos előrejelzést, a strandon lévő zászlót vagy a vízimentőt.
+Újhold|Növekvő holdsarló|Első negyed|Növekvő hold|Telihold|Fogyó hold|Utolsó negyed|Fogyó holdsarló
+Megnyitás az Apple Térképben|Elhagyja a Pelagost. Az Apple Térkép internetet használ.|A 112 hívása
+Halak, amelyeket láttam|Különböző halak: %lld|Mentett halak|Nyisson meg egy halat, és koppintson a „Láttam” gombra.|Nap|Nincs megadva|Jegyzet
+Nincs fiók, reklám, elemzés vagy követés. Jegyzetei, mentett halai és videói az eszközein maradnak.|Az app soha nem csatlakozik az internethez. Minden, amit lát, benne van. Csak a megkoppintott linkek nyitják meg a böngészőt, a Térképet vagy a telefont.|Nem kéri a tartózkodási helyét. A térséget Ön választja ki.|Fotók, videók és adatok|A fotók és videók a Wikimedia Commonsból származnak, a mellettük feltüntetett licenc alatt. Méretüket ehhez az apphoz módosítottuk.
+Minden nap egy új hal és a története.|Tenger és évszak|Szokásos vízhőmérséklet, Nap, Hold és a hónap halai.|Kiválasztja a widget tengeri térségét.|Megmondja a térsége mai halát.

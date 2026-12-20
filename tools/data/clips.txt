@@ -1,0 +1,13 @@
+# Fish, first second and length of the clip that goes into the app. Fish that are missing here get no video.
+angler 136 12
+bluefin 14 12
+carp 1 11
+chimaera 14 12
+gilthead 0 8
+grayling 1 5
+mullet-red 15 12
+pike 0 7.8
+plaice 16 12
+saddled 33 11
+stickleback 4 10
+stingray 3 10

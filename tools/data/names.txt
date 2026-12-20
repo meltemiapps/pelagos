@@ -1,0 +1,127 @@
+# Names written or chosen by hand. They win over Wikidata, which often has only the Latin name or a rare local one.
+# id | it | es | pt | fr
+gilthead | Orata | Dorada | Dourada | Daurade royale
+seabass | Spigola | Lubina | Robalo | Bar commun
+whitebream | Sarago maggiore | Sargo | Sargo | Sar commun
+saddled | Occhiata | Oblada | Dobradiça | Oblade
+salema | Salpa | Salema | Salema | Saupe
+redporgy | Pagro | Pargo | Pargo | Pagre commun
+dentex | Dentice | Dentón | Dentão | Denté commun
+pandora | Pagello fragolino | Breca | Bica | Pageot commun
+bogue | Boga | Boga | Boga-do-mar | Bogue
+grouper | Cernia bruna | Mero | Garoupa | Mérou brun
+mullet-red | Triglia di scoglio | Salmonete de roca | Salmonete | Rouget de roche
+parrotfish | Pesce pappagallo mediterraneo | Vieja colorada | Peixe-papagaio | Poisson-perroquet méditerranéen
+rainbow | Donzella | Doncella | Judia | Girelle
+swordfish | Pesce spada | Pez espada | Espadarte | Espadon
+bluefin | Tonno rosso | Atún rojo | Atum-rabilho | Thon rouge
+mackerel | Sgombro | Caballa | Sarda | Maquereau commun
+bonito | Palamita | Bonito del Atlántico | Serrajão | Bonite à dos rayé
+amberjack | Ricciola | Pez limón | Charuteiro | Sériole couronnée
+mahi | Lampuga | Lampuga | Dourado | Coryphène
+sardine | Sardina | Sardina | Sardinha | Sardine
+anchovy | Acciuga | Boquerón | Biqueirão | Anchois
+mullet | Cefalo | Mújol | Tainha | Mulet cabot
+moray | Murena | Morena mediterránea | Moreia | Murène commune
+conger | Grongo | Congrio | Safio | Congre
+eel | Anguilla | Anguila europea | Enguia | Anguille d’Europe
+scorpionfish | Scorfano rosso | Cabracho | Rascasso-vermelho | Rascasse rouge
+lionfish | Pesce scorpione | Pez león | Peixe-leão | Poisson-lion
+pufferfish | Pesce palla argenteo | Pez globo de mejillas plateadas | Peixe-balão-prateado | Poisson-ballon à bande argentée
+weever | Tracina drago | Escorpión | Peixe-aranha-maior | Grande vive
+johndory | Pesce San Pietro | Pez de San Pedro | Peixe-galo | Saint-pierre
+seahorse | Cavalluccio marino | Caballito de mar | Cavalo-marinho | Hippocampe moucheté
+sunfish | Pesce luna | Pez luna | Peixe-lua | Poisson-lune
+stargazer | Pesce prete | Miracielo | Cabeçudo | Uranoscope
+angler | Rana pescatrice | Rape | Tamboril | Baudroie commune
+sole | Sogliola | Lenguado | Linguado | Sole commune
+turbot | Rombo chiodato | Rodaballo | Pregado | Turbot
+stingray | Trigone | Pastinaca | Uge | Pastenague commune
+thornback | Razza chiodata | Raya de clavos | Raia-lenga | Raie bouclée
+electric | Torpedine marezzata | Tembladera | Tremelga | Torpille marbrée
+catshark | Gattuccio | Pintarroja | Pata-roxa | Petite roussette
+blueshark | Verdesca | Tintorera | Tintureira | Requin bleu
+basking | Squalo elefante | Tiburón peregrino | Tubarão-frade | Requin pèlerin
+whiteshark | Squalo bianco | Tiburón blanco | Tubarão-branco | Grand requin blanc
+angelshark | Squadro | Angelote | Anjo | Ange de mer
+cod | Merluzzo atlantico | Bacalao del Atlántico | Bacalhau-do-atlântico | Morue de l’Atlantique
+haddock | Eglefino | Eglefino | Arinca | Églefin
+whiting | Merlano | Merlán | Badejo | Merlan
+hake | Nasello | Merluza europea | Pescada | Merlu commun
+herring | Aringa | Arenque | Arenque | Hareng de l’Atlantique
+sprat | Spratto | Espadín | Espadilha | Sprat
+halibut | Halibut atlantico | Fletán del Atlántico | Alabote | Flétan de l’Atlantique
+wolffish | Pesce lupo | Perro del norte | Peixe-lobo | Loup de l’Atlantique
+lumpfish | Ciclottero | Lumpo | Peixe-lapa | Lompe
+cuckoo | Tordo fischietto | Gallano | Bodião-canário | Labre mêlé
+plaice | Platessa | Solla | Solha | Plie
+salmon | Salmone atlantico | Salmón atlántico | Salmão-do-atlântico | Saumon atlantique
+trout | Trota | Trucha común | Truta | Truite commune
+pike | Luccio | Lucio | Lúcio | Brochet
+perch | Pesce persico | Perca de río | Perca-europeia | Perche commune
+carp | Carpa | Carpa común | Carpa | Carpe commune
+wels | Siluro | Siluro | Siluro | Silure glane
+sturgeon | Storione comune | Esturión común | Esturjão | Esturgeon d’Europe
+grayling | Temolo | Tímalo | Peixe-sombra | Ombre commun
+lamprey | Lampreda di mare | Lamprea marina | Lampreia-marinha | Lamproie marine
+damselfish | Castagnola | Castañuela | Castanheta | Castagnole noire
+flying | Pesce volante mediterraneo | Pez volador mediterráneo | Peixe-voador | Exocet méditerranéen
+garfish | Aguglia | Aguja | Peixe-agulha | Orphie
+stickleback | Spinarello | Espinoso | Esgana-gata | Épinoche à trois épines
+chimaera | Chimera | Quimera | Quimera | Chimère commune
+meagre | Ombrina boccadoro | Corvina | Corvina | Maigre
+# Single names for other languages: language id name
+de flying Mittelmeer-Fliegender-Fisch
+de mullet-red Streifenbarbe
+de hake Europäischer Seehecht
+de redporgy Gemeine Meerbrasse
+nl redporgy Rode zeebrasem
+nl parrotfish Europese papegaaivis
+nl mullet Grootkopharder
+nl pufferfish Zilverwangkogelvis
+sv saddled Oblada
+sv amberjack Stor seriola
+sv mullet Storhuvad multe
+sv lionfish Drakfisk
+sv pufferfish Silverkindad blåsfisk
+pl redporgy Pagrus różowy
+pl amberjack Seriola olbrzymia
+pl trout Troć wędrowna
+tr whitebream Karagöz
+tr salema Sarpa
+tr bluefin Orkinos
+tr mahi Lambuka
+tr eel Yılan balığı
+tr lionfish Aslan balığı
+tr seahorse Denizatı
+tr thornback Vatoz
+tr electric Elektrik balığı
+tr catshark Kedi balığı
+tr angelshark Keler
+tr flying Uçan balık
+nb seahorse Sjøhest
+nb moray Murene
+nb lionfish Løvefisk
+da mahi Guldmakrel
+da seahorse Søhest
+da angelshark Havengel
+da lamprey Havlampret
+da cuckoo Blåstak
+da stargazer Stjernekigger
+da mullet Storhovedet multe
+ro seahorse Căluț de mare
+ro cod Cod de Atlantic
+ro halibut Halibut
+ro electric Torpilă
+ro angelshark Înger de mare
+ro lamprey Chișcar de mare
+ro sole Limbă de mare
+hr seahorse Morski konjic
+hr sole List
+hr turbot Oblić
+hr stingray Žutulja
+hr thornback Raža kamenica
+hr herring Sleđ
+hr salmon Atlantski losos
+hr lionfish Vatrenjača
+hr flying Poletuša
