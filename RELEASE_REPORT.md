@@ -89,3 +89,12 @@ xcrun altool --upload-app -f Pelagos.ipa -t ios --apiKey KEY_ID --apiIssuer ISSU
 Source, builds, package cache, temporary files, archives and this project's three simulators are in this folder on the SSD.
 Xcode and Apple's simulator system images are on the internal disk; Apple offers no supported way to move them. Apple's tools also write
 small logs and preference files to `~/Library`. Nothing that was already on the internal disk was moved or deleted.
+
+## Recommendations for later versions
+
+1. Have a Greek and an English marine biologist read the stories, and native speakers check the main languages.
+2. Add stories in Italian, Spanish, French and German first: most visitors to these seas read one of them.
+3. Ask local diving centres for their own photos and videos under a free licence, for the fish that now have a drawing or no video.
+4. Add the protected areas, minimum catch sizes and closed seasons of each country, with a link to the official source.
+5. Offer an optional, user-started download of more photos, kept on the device, if the app grows past the App Store's comfortable size.
+6. Test on a real iPhone, iPad and Apple Watch, and once with VoiceOver from start to end.
