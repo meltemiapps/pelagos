@@ -22,7 +22,7 @@ struct FishListView: View {
             .scrollClipDisabled()
             Text(L("Fish with stories: \(found.count)")).font(.subheadline).foregroundStyle(Color.soft).frame(maxWidth: .infinity, alignment: .leading).accessibilityIdentifier("count")
             if found.isEmpty { ContentUnavailableView(L("Nothing here yet"), systemImage: "fish").glassCard() }
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 156), spacing: 12, alignment: .top)], spacing: 12) { ForEach(found) { FishTile(fish: $0) } }
+            FishGrid(fish: found)
             RowLink(route: .catalogue, symbol: "list.bullet.rectangle.fill", title: L("All recorded fish"), detail: L("Names and status of more fish: \(Media.catalogue.count)"), id: "catalogue")
         }
         .searchable(text: $text, placement: .navigationBarDrawer(displayMode: .always), prompt: Text(L("Name in any language")))

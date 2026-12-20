@@ -68,7 +68,7 @@ private struct SeaPage: View {
             Text(Texts.region(s.region)).font(.headline).foregroundStyle(Color.finGold)
             Label("\(L("Usual sea surface")) \(Texts.degrees(s.temperature))", systemImage: "thermometer.medium")
             if let sun = s.sun { Label(Texts.time(sun.rise, s.zone), systemImage: "sunrise.fill"); Label(Texts.time(sun.set, s.zone), systemImage: "sunset.fill") }
-            Label(Texts.moon(s.moon), systemImage: Texts.moonSymbol(s.moon))
+            Label { Text(Texts.moon(s.moon)) } icon: { MoonIcon(phase: s.moon) }
         }
         .font(.footnote).lineLimit(1).minimumScaleFactor(0.6).frame(maxWidth: .infinity, alignment: .leading)
     }

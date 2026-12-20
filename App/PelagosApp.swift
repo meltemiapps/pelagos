@@ -126,7 +126,7 @@ struct RowLink: View {
     var body: some View {
         NavigationLink(value: route) {
             HStack(spacing: 14) {
-                Image(systemName: symbol).font(.title3).foregroundStyle(Color.finGold).frame(width: 32).accessibilityHidden(true)
+                Image(systemName: symbol).font(.title3).foregroundStyle(Color.finGold).frame(width: 32).dynamicTypeSize(...DynamicTypeSize.xxxLarge).accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 3) {
                     Text(title).font(.headline)
                     if !detail.isEmpty { Text(detail).font(.subheadline).foregroundStyle(Color.soft).lineLimit(2) }

@@ -14,7 +14,7 @@ struct FishView: View {
         let l = Texts.language, t = fish.story(l)
         Page(title: fish.name(l), habitat: fish.habitat) {
             VStack(alignment: .leading, spacing: 0) {
-                Button { zoomed = true } label: { FishImage(url: Media.photo(fish.id) ?? Library.thumbnail(fish.id), habitat: fish.habitat, pixels: 1400).frame(height: 280) }
+                Button { zoomed = true } label: { FishImage(url: Media.photo(fish.id) ?? Library.thumbnail(fish.id), habitat: fish.habitat, pixels: 1280).frame(height: 280) }
                     .buttonStyle(.plain).accessibilityLabel(L("Photo of \(fish.name(l))")).accessibilityIdentifier("photo")
                 VStack(alignment: .leading, spacing: 6) {
                     Text(fish.name(l)).font(.system(.largeTitle, design: .serif).weight(.semibold)).accessibilityAddTraits(.isHeader).accessibilityIdentifier("fish-name")

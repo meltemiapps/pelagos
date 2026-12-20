@@ -108,11 +108,17 @@ struct LogoView: View {
     }
 }
 
+/// The Moon with its lit part bright. iOS swaps these symbols in dark mode and watchOS does not, so the mode is fixed for the symbol alone.
+struct MoonIcon: View {
+    let phase: Int
+    var body: some View { Image(systemName: Texts.moonSymbol(phase)).symbolRenderingMode(.hierarchical).environment(\.colorScheme, .light) }
+}
+
 /// A bundled picture, or the habitat's colours when there is none. Pictures are decoded at the size they are needed.
 struct FishImage: View {
     let url: URL?
     let habitat: Habitat
-    var pixels = 480
+    var pixels = 420
     var body: some View {
         // The colour decides the size and the picture fills it, so a wide photo never stretches its card.
         Rectangle().fill(habitat.gradient).overlay {

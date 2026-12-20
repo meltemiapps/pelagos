@@ -65,7 +65,7 @@ struct SeaWidgetView: View {
             Text(t).font(.system(size: 36, weight: .semibold, design: .serif))
             Text(L("Usual sea surface")).font(.caption2).foregroundStyle(Color.soft)
             if let sun { Label(sun.text, systemImage: sun.symbol) }
-            Label(Texts.moon(s.moon), systemImage: Texts.moonSymbol(s.moon))
+            Label { Text(Texts.moon(s.moon)) } icon: { MoonIcon(phase: s.moon) }
         }
         .font(.caption).lineLimit(1).minimumScaleFactor(0.7).frame(maxWidth: .infinity, alignment: .leading)
     }

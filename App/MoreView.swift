@@ -31,7 +31,7 @@ struct FavouritesView: View {
         let all = model.state.favourites.compactMap(Library.fish)
         Page(title: L("Saved fish")) {
             if all.isEmpty { ContentUnavailableView(L("Nothing here yet"), systemImage: "heart").glassCard() }
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 156), spacing: 12, alignment: .top)], spacing: 12) { ForEach(all) { FishTile(fish: $0) } }
+            FishGrid(fish: all)
         }
     }
 }
@@ -53,7 +53,7 @@ struct SightingsView: View {
                         Spacer(minLength: 0)
                         Button(role: .destructive) { model.delete(s) } label: { Image(systemName: "trash").frame(width: 44, height: 44) }.foregroundStyle(Color.coral).accessibilityLabel(L("Delete")).accessibilityIdentifier("delete-sighting")
                     }
-                    .glassCard().accessibilityIdentifier("sighting-\(f.id)")
+                    .glassCard().accessibilityElement(children: .contain).accessibilityIdentifier("sighting-\(f.id)")
                 }
             }
             Text(L("This stays on your device.")).font(.caption).foregroundStyle(Color.soft)

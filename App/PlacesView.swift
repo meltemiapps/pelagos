@@ -42,7 +42,7 @@ struct PlaceView: View {
             }
             .glassCard()
             Heading(L("Fish"))
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 156), spacing: 12, alignment: .top)], spacing: 12) { ForEach(place.fish.compactMap(Library.fish)) { FishTile(fish: $0) } }
+            FishGrid(fish: place.fish.compactMap(Library.fish))
             if let u = URL(string: "https://maps.apple.com/?ll=\(place.latitude),\(place.longitude)&z=10") {
                 Link(destination: u) { Label(L("Open in Apple Maps"), systemImage: "map") }.buttonStyle(GlassButtonStyle())
                 Text(L("This leaves Pelagos. Apple Maps uses the internet.")).font(.caption).foregroundStyle(Color.soft)

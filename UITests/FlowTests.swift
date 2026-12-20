@@ -99,7 +99,7 @@ final class FlowTests: XCTestCase {
     func testPrivacyScreenPassesItsOwnCheck() { launch(); go("more"); tap("privacy"); see(id("audit-passed")); shot("privacy") }
     func testLicenceAndCredits() {
         launch(); go("more"); tap("license"); see(app.staticTexts.containing(NSPredicate(format: "label CONTAINS 'GNU GENERAL PUBLIC LICENSE'")).firstMatch); app.terminate()
-        launch(); go("more"); tap("credits"); see(app.staticTexts["Wikidata, CC0"]); shot("credits")
+        launch(); go("more"); tap("credits"); see(id("Wikidata, CC0")); shot("credits")
     }
     func testLargestTextKeepsEveryAreaUsable() {
         launch(more: ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]); for a in areas { go(a); sleep(1); shot("large-\(a)") }

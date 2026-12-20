@@ -52,7 +52,7 @@ import Foundation
         switch phase { case 0: L("New moon"); case 1: L("Waxing crescent"); case 2: L("First quarter"); case 3: L("Waxing gibbous"); case 4: L("Full moon"); case 5: L("Waning gibbous"); case 6: L("Last quarter"); default: L("Waning crescent") }
     }
     static func moonSymbol(_ phase: Int) -> String {
-        ["moonphase.new.moon", "moonphase.waxing.crescent", "moonphase.first.quarter", "moonphase.waxing.gibbous", "moonphase.full.moon", "moonphase.waning.gibbous", "moonphase.last.quarter", "moonphase.waning.crescent"][phase]
+        ["moonphase.new.moon", "moonphase.waxing.crescent", "moonphase.first.quarter", "moonphase.waxing.gibbous", "moonphase.full.moon", "moonphase.waning.gibbous", "moonphase.last.quarter", "moonphase.waning.crescent"][phase] + ".inverse"
     }
 
     // MARK: Numbers and dates

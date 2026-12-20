@@ -5,6 +5,7 @@ import SwiftUI
 
 struct TodayView: View {
     @Environment(Model.self) private var model
+    @Environment(\.dynamicTypeSize) private var size
     var body: some View {
         let sea = model.sea
         Page(title: L("Today"), habitat: model.state.region.habitat) {
@@ -21,7 +22,7 @@ struct TodayView: View {
             if !sea.season.isEmpty {
                 Heading(L("Seen most in this month"))
                 ScrollView(.horizontal, showsIndicators: false) {
-                    LazyHStack(spacing: 12) { ForEach(sea.season.prefix(16)) { FishTile(fish: $0).frame(width: 156) } }
+                    LazyHStack(spacing: 12) { ForEach(sea.season.prefix(16)) { FishTile(fish: $0).frame(width: size.isAccessibilitySize ? 260 : 156) } }
                 }
                 .scrollClipDisabled()
             }
@@ -31,7 +32,7 @@ struct TodayView: View {
     private func hero(_ f: Fish) -> some View {
         NavigationLink(value: Route.fish(f.id)) {
             VStack(alignment: .leading, spacing: 0) {
-                FishImage(url: Media.photo(f.id) ?? Library.thumbnail(f.id), habitat: f.habitat, pixels: 1400).frame(height: 240)
+                FishImage(url: Media.photo(f.id) ?? Library.thumbnail(f.id), habitat: f.habitat, pixels: 1280).frame(height: 240)
                 VStack(alignment: .leading, spacing: 6) {
                     Text(L("Fish of the day")).font(.caption.bold()).foregroundStyle(Color.finGold)
                     Text(f.name(Texts.language)).font(.system(.title, design: .serif).weight(.semibold))
@@ -61,23 +62,33 @@ struct RegionPicker: View {
 
 /// Sun, Moon and typical water temperature.
 struct SeaStrip: View {
+    @Environment(\.dynamicTypeSize) private var size
     let sea: SeaNow
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            LazyVGrid(columns: [GridItem(.adaptive(minimum: 136), alignment: .leading)], alignment: .leading, spacing: 14) {
-                item("thermometer.medium", Texts.degrees(sea.temperature), L("Usual sea surface"))
-                item(Texts.moonSymbol(sea.moon), Texts.moon(sea.moon), Sky.springTide(sea.date) ? L("Larger tides") : L("Smaller tides"))
-                if let s = sea.sun { item("sunrise.fill", Texts.time(s.rise, sea.zone), Texts.clock(L("Sunrise"), sea.zone, sea.date)); item("sunset.fill", Texts.time(s.set, sea.zone), Texts.clock(L("Sunset"), sea.zone, sea.date)) }
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: size.isAccessibilitySize ? 260 : 136), alignment: .leading)], alignment: .leading, spacing: 14) {
+                item(Image(systemName: "thermometer.medium"), Texts.degrees(sea.temperature), L("Usual sea surface"))
+                item(MoonIcon(phase: sea.moon), Texts.moon(sea.moon), Sky.springTide(sea.date) ? L("Larger tides") : L("Smaller tides"))
+                if let s = sea.sun { item(Image(systemName: "sunrise.fill"), Texts.time(s.rise, sea.zone), Texts.clock(L("Sunrise"), sea.zone, sea.date)); item(Image(systemName: "sunset.fill"), Texts.time(s.set, sea.zone), Texts.clock(L("Sunset"), sea.zone, sea.date)) }
             }
             Text(L("Worked out on this device. Not a live measurement or a forecast.")).font(.caption).foregroundStyle(Color.soft)
         }
     }
-    private func item(_ symbol: String, _ value: String, _ label: String) -> some View {
+    private func item(_ icon: some View, _ value: String, _ label: String) -> some View {
         HStack(spacing: 10) {
-            Image(systemName: symbol).font(.title3).foregroundStyle(Color.finGold).frame(width: 28).accessibilityHidden(true)
+            icon.font(.title3).foregroundStyle(Color.finGold).frame(width: 28).dynamicTypeSize(...DynamicTypeSize.xxxLarge).accessibilityHidden(true)
             VStack(alignment: .leading) { Text(value).font(.headline); Text(label).font(.caption).foregroundStyle(Color.soft) }
         }
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// Fish side by side, or one below the other when the text is very large.
+struct FishGrid: View {
+    @Environment(\.dynamicTypeSize) private var size
+    let fish: [Fish]
+    var body: some View {
+        LazyVGrid(columns: [GridItem(.adaptive(minimum: size.isAccessibilitySize ? 300 : 156), spacing: 12, alignment: .top)], spacing: 12) { ForEach(fish) { FishTile(fish: $0) } }
     }
 }
 
