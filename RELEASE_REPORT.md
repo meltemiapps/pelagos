@@ -53,24 +53,9 @@ The screens were also looked at with Reduce Transparency on: the cards and the t
 
 ## TestFlight
 
-**Not uploaded.** The app was archived and signed with the developer team, and the upload was tried on 20 December 2026. App Store Connect refused it:
-
-> App record with bundle identifier "uk.co.meltemiapps.pelagos" not found on App Store Connect.
-
-To finish:
-
-1. In App Store Connect choose Apps, then +, then New App. Platform iOS, name "Pelagos Fish Finder" (or another free name), primary language
-   English (U.K.), bundle ID `uk.co.meltemiapps.pelagos`, SKU `pelagos`.
-2. Run `bash scripts/ship-testflight.sh`. It signs and uploads, and never submits to App Review. For every later upload run
-   `BUMP=1 bash scripts/ship-testflight.sh`.
-
-Instead of step 2, in Xcode: open `build/archives/Pelagos-1.xcarchive`, then in the Organizer choose Distribute App, App Store Connect, Upload.
-
-With an App Store Connect API key and an exported `.ipa`:
-
-```bash
-xcrun altool --upload-app -f Pelagos.ipa -t ios --apiKey KEY_ID --apiIssuer ISSUER_ID
-```
+**Uploaded.** On 20 December 2026 the App Store Connect record "Pelagos Fish Finder" was created (Apple ID 6849967196, SKU `pelagos`,
+primary language English (U.K.)), and build 1.0.0 (1) was signed and uploaded with `scripts/ship-testflight.sh`. Nothing was submitted to
+App Review. Later uploads: `BUMP=1 bash scripts/ship-testflight.sh`.
 
 ## Known limits
 
