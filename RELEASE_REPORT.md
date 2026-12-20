@@ -31,7 +31,7 @@ Three test rounds were needed, of the six allowed.
 | --- | --- | --- |
 | 1 | 2 of 18 screen tests failed, on both devices | The delete button of a sighting could not be reached on its own, also for VoiceOver. One test looked for a link as plain text. Lists were crowded at the largest text size |
 | 2 | Everything passed | Looking at the pictures showed a wrong Moon symbol on the watch. Fixed on all devices |
-| 3 | Everything passed | Nothing |
+| 3 | Everything passed | The fish of the day photo is taller on iPad, because the head was cut off. Four iPad screen tests and the archive were run again after that |
 
 The screens were also looked at with Reduce Transparency on: the cards and the tab bar turn solid. Pictures are in [docs/demo](docs/demo).
 

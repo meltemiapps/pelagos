@@ -6,6 +6,7 @@ import SwiftUI
 struct TodayView: View {
     @Environment(Model.self) private var model
     @Environment(\.dynamicTypeSize) private var size
+    @Environment(\.horizontalSizeClass) private var width
     var body: some View {
         let sea = model.sea
         Page(title: L("Today"), habitat: model.state.region.habitat) {
@@ -32,7 +33,7 @@ struct TodayView: View {
     private func hero(_ f: Fish) -> some View {
         NavigationLink(value: Route.fish(f.id)) {
             VStack(alignment: .leading, spacing: 0) {
-                FishImage(url: Media.photo(f.id) ?? Library.thumbnail(f.id), habitat: f.habitat, pixels: 1280).frame(height: 240)
+                FishImage(url: Media.photo(f.id) ?? Library.thumbnail(f.id), habitat: f.habitat, pixels: 1280).frame(height: width == .regular ? 400 : 240)
                 VStack(alignment: .leading, spacing: 6) {
                     Text(L("Fish of the day")).font(.caption.bold()).foregroundStyle(Color.finGold)
                     Text(f.name(Texts.language)).font(.system(.title, design: .serif).weight(.semibold))
