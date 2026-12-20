@@ -1,0 +1,38 @@
+name: Pelagos
+options:
+  bundleIdPrefix: uk.co.meltemiapps
+  deploymentTarget: {iOS: "26.0", watchOS: "26.0"}
+  developmentLanguage: en
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: 0.1.0
+    CURRENT_PROJECT_VERSION: 1
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_CFBundleDisplayName: Pelagos
+targets:
+  Pelagos:
+    type: application
+    platform: iOS
+    sources: [App]
+    dependencies: [{target: PelagosWatch}]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: uk.co.meltemiapps.pelagos
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    scheme: {testTargets: [PelagosTests]}
+  PelagosWatch:
+    type: application
+    platform: watchOS
+    sources: [Watch]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: uk.co.meltemiapps.pelagos.watchkitapp
+        INFOPLIST_KEY_WKCompanionAppBundleIdentifier: uk.co.meltemiapps.pelagos
+    scheme: {}
+  PelagosTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies: [{target: Pelagos}]
