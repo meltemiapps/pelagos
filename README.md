@@ -1,5 +1,7 @@
 # Pelagos Fish Finder
 
+**Coming soon to the App Store.** Website: [meltemiapps.co.uk/pelagos](https://meltemiapps.co.uk/pelagos/)
+
 An iPhone, iPad and Apple Watch guide to the fish of European seas, rivers and lakes: their names, groups, stories, seasons,
 places and the advice that goes with them. GPL-3.0-or-later. No tracking, no data collection, no network connections.
 
